@@ -1,0 +1,134 @@
+{
+  "timeline": [
+    {
+      "year": 1924,
+      "event": "出生于内布拉斯加州奥马哈",
+      "category": "personal"
+    },
+    {
+      "year": 1943,
+      "event": "从密歇根大学辍学，参加二战，服役于陆军航空队",
+      "category": "personal"
+    },
+    {
+      "year": 1946,
+      "event": "进入哈佛法学院（未完成本科学位直接录取）",
+      "category": "education"
+    },
+    {
+      "year": 1948,
+      "event": "哈佛法学院毕业，以优异成绩获法学博士学位",
+      "category": "education"
+    },
+    {
+      "year": 1948,
+      "event": "加入加州赖特与加勒特律师事务所",
+      "category": "career"
+    },
+    {
+      "year": 1953,
+      "event": "与第一任妻子离婚，经历人生低谷",
+      "category": "personal"
+    },
+    {
+      "year": 1955,
+      "event": "一只眼睛因白内障手术失败失明",
+      "category": "personal"
+    },
+    {
+      "year": 1956,
+      "event": "与南希·巴里·博斯韦克结婚",
+      "category": "personal"
+    },
+    {
+      "year": 1959,
+      "event": "在奥马哈通过戴维斯家族介绍首次与巴菲特见面",
+      "category": "personal"
+    },
+    {
+      "year": 1962,
+      "event": "成立 Wheeler, Munger & Company 投资合伙企业",
+      "category": "career"
+    },
+    {
+      "year": 1962,
+      "event": "与杰克·惠勒合伙开展房地产开发",
+      "category": "career"
+    },
+    {
+      "year": 1972,
+      "event": "推动巴菲特收购喜诗糖果，投资哲学转折点",
+      "category": "investing"
+    },
+    {
+      "year": 1975,
+      "event": "关闭投资合伙企业，14年复合年化19.8%（道琼斯同期5.2%）",
+      "category": "career"
+    },
+    {
+      "year": 1977,
+      "event": "加入Daily Journal公司董事会",
+      "category": "career"
+    },
+    {
+      "year": 1978,
+      "event": "正式成为伯克希尔·哈撒韦副董事长",
+      "category": "career"
+    },
+    {
+      "year": 1983,
+      "event": "成为Wesco Financial董事长",
+      "category": "career"
+    },
+    {
+      "year": 1986,
+      "event": "哈佛大学毕业典礼演讲《如何让生活悲惨》",
+      "category": "speech"
+    },
+    {
+      "year": 1994,
+      "event": "南加州大学商学院演讲《论普世智慧》",
+      "category": "speech"
+    },
+    {
+      "year": 1995,
+      "event": "哈佛法学院发表《人类误判心理学》演讲",
+      "category": "speech"
+    },
+    {
+      "year": 1996,
+      "event": "斯坦福法学院演讲《关于实际思考的实际思考》（可口可乐案例）",
+      "category": "speech"
+    },
+    {
+      "year": 2003,
+      "event": "加州大学圣塔芭芭拉分校演讲《学院派经济学的不足》",
+      "category": "speech"
+    },
+    {
+      "year": 2005,
+      "event": "修订版《人类误判心理学》收录于《穷查理宝典》",
+      "category": "speech"
+    },
+    {
+      "year": 2008,
+      "event": "通过李录投资比亚迪，伯克希尔入股",
+      "category": "investing"
+    },
+    {
+      "year": 2011,
+      "event": "Wesco Financial与Daily Journal合并，芒格任Daily Journal董事长",
+      "category": "career"
+    },
+    {
+      "year": 2014,
+      "event": "Daily Journal年度股东会开始公开直播，成为芒格思想传播平台",
+      "category": "career"
+    },
+    {
+      "year": 2023,
+      "event": "11月28日去世，享年99岁",
+      "category": "personal"
+    }
+  ]
+}

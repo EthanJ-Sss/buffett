@@ -1,0 +1,196 @@
+{
+  "books": [
+    {
+      "title": "Influence",
+      "author": "Robert Cialdini",
+      "category": "psychology",
+      "munger_comment": "改变了我的人生"
+    },
+    {
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "category": "psychology",
+      "munger_comment": "认知偏误的科学版本，与人类误判心理学相互印证"
+    },
+    {
+      "title": "The Selfish Gene",
+      "author": "Richard Dawkins",
+      "category": "biology",
+      "munger_comment": "进化论思维模型的重要来源"
+    },
+    {
+      "title": "Guns, Germs, and Steel",
+      "author": "Jared Diamond",
+      "category": "history",
+      "munger_comment": "宏观历史思维，理解文明兴衰"
+    },
+    {
+      "title": "Poor Richard's Almanack",
+      "author": "Benjamin Franklin",
+      "category": "wisdom",
+      "munger_comment": "芒格效仿的榜样，《穷查理宝典》命名来源"
+    },
+    {
+      "title": "The Intelligent Investor",
+      "author": "Benjamin Graham",
+      "category": "investing",
+      "munger_comment": "价值投资圣经"
+    },
+    {
+      "title": "Security Analysis",
+      "author": "Benjamin Graham & David Dodd",
+      "category": "investing",
+      "munger_comment": "证券分析基础"
+    },
+    {
+      "title": "Common Stocks and Uncommon Profits",
+      "author": "Philip Fisher",
+      "category": "investing",
+      "munger_comment": "成长投资与管理层评估"
+    },
+    {
+      "title": "Titan",
+      "author": "Ron Chernow",
+      "category": "biography",
+      "munger_comment": "洛克菲勒传，资本家的典范"
+    },
+    {
+      "title": "Benjamin Franklin: An American Life",
+      "author": "Walter Isaacson",
+      "category": "biography",
+      "munger_comment": "效仿Franklin的理性传统"
+    },
+    {
+      "title": "Einstein: His Life and Universe",
+      "author": "Walter Isaacson",
+      "category": "biography",
+      "munger_comment": "独立思考的典范"
+    },
+    {
+      "title": "The Lessons of History",
+      "author": "Will & Ariel Durant",
+      "category": "history",
+      "munger_comment": "历史模型与人类行为规律"
+    },
+    {
+      "title": "Letters from a Stoic",
+      "author": "Seneca",
+      "category": "philosophy",
+      "munger_comment": "斯多葛哲学，理性与自律"
+    },
+    {
+      "title": "Only the Paranoid Survive",
+      "author": "Andy Grove",
+      "category": "business",
+      "munger_comment": "竞争战略与战略转折点"
+    },
+    {
+      "title": "Built to Last",
+      "author": "Jim Collins & Jerry Porras",
+      "category": "business",
+      "munger_comment": "持久优秀企业的特质"
+    },
+    {
+      "title": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "category": "economics",
+      "munger_comment": "经济学基础"
+    },
+    {
+      "title": "Thinking Strategically",
+      "author": "Avinash Dixit & Barry Nalebuff",
+      "category": "economics",
+      "munger_comment": "博弈论应用"
+    },
+    {
+      "title": "The Blind Watchmaker",
+      "author": "Richard Dawkins",
+      "category": "biology",
+      "munger_comment": "进化论与复杂系统"
+    },
+    {
+      "title": "Poor Charlie's Almanack",
+      "author": "Peter Kaufman (ed.)",
+      "category": "munger",
+      "munger_comment": "芒格思想最全面的汇编"
+    },
+    {
+      "title": "Damn Right!",
+      "author": "Janet Lowe",
+      "category": "biography",
+      "munger_comment": "芒格传记"
+    },
+    {
+      "title": "Seeking Wisdom",
+      "author": "Peter Bevelin",
+      "category": "mental_models",
+      "munger_comment": "将芒格思想与各学科融合"
+    },
+    {
+      "title": "The Tao of Charlie Munger",
+      "author": "David Clark",
+      "category": "munger",
+      "munger_comment": "芒格语录精选与解读"
+    },
+    {
+      "title": "Charlie Munger: The Complete Investor",
+      "author": "Tren Griffin",
+      "category": "munger",
+      "munger_comment": "系统化芒格投资哲学"
+    },
+    {
+      "title": "Investing: The Last Liberal Art",
+      "author": "Robert Hagstrom",
+      "category": "mental_models",
+      "munger_comment": "受芒格启发的格栅理论"
+    },
+    {
+      "title": "Probability Theory: The Logic of Science",
+      "author": "E.T. Jaynes",
+      "category": "mathematics",
+      "munger_comment": "贝叶斯推理与概率思维"
+    },
+    {
+      "title": "The Psychology of Persuasion",
+      "author": "Robert Cialdini",
+      "category": "psychology",
+      "munger_comment": "与Influence同作者，社会心理学"
+    },
+    {
+      "title": "The Outsiders",
+      "author": "William Thorndike",
+      "category": "business",
+      "munger_comment": "卓越资本配置者的特质"
+    },
+    {
+      "title": "The Making of the Atomic Bomb",
+      "author": "Richard Rhodes",
+      "category": "history",
+      "munger_comment": "复杂项目与系统思维"
+    },
+    {
+      "title": "Deep Simplicity",
+      "author": "John Gribbin",
+      "category": "science",
+      "munger_comment": "复杂系统与混沌理论"
+    },
+    {
+      "title": "Fiasco",
+      "author": "Frank Partnoy",
+      "category": "finance",
+      "munger_comment": "金融衍生品与道德风险"
+    },
+    {
+      "title": "The Third Chimpanzee",
+      "author": "Jared Diamond",
+      "category": "biology",
+      "munger_comment": "人类行为与进化"
+    },
+    {
+      "title": "Influence: Science and Practice",
+      "author": "Robert Cialdini",
+      "category": "psychology",
+      "munger_comment": "影响力研究的学术版"
+    }
+  ]
+}

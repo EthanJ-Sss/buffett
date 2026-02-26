@@ -1,0 +1,141 @@
+{
+  "business_quality": {
+    "weight": 0.30,
+    "criteria": [
+      {
+        "name": "consistent_roe",
+        "label": "ROE 稳定性",
+        "description": "过去10年ROE持续>15%",
+        "threshold": 15,
+        "scoring_method": "threshold",
+        "data_source": "yfinance"
+      },
+      {
+        "name": "profit_margins",
+        "label": "净利润率",
+        "description": "净利润率稳定或上升，且高于行业平均",
+        "threshold": 20,
+        "scoring_method": "threshold",
+        "data_source": "yfinance"
+      },
+      {
+        "name": "revenue_growth",
+        "label": "收入增长",
+        "description": "过去10年收入复合增长率",
+        "threshold": 10,
+        "scoring_method": "range",
+        "data_source": "yfinance"
+      },
+      {
+        "name": "simple_business",
+        "label": "业务简单性",
+        "description": "业务是否简单可理解",
+        "scoring_method": "qualitative",
+        "data_source": "ai"
+      }
+    ]
+  },
+  "financial_health": {
+    "weight": 0.25,
+    "criteria": [
+      {
+        "name": "debt_to_equity",
+        "label": "负债权益比",
+        "description": "长期负债/股东权益 < 0.5",
+        "threshold": 0.5,
+        "scoring_method": "threshold",
+        "data_source": "yfinance"
+      },
+      {
+        "name": "current_ratio",
+        "label": "流动比率",
+        "description": "流动比率 > 1.5",
+        "threshold": 1.5,
+        "scoring_method": "threshold",
+        "data_source": "yfinance"
+      },
+      {
+        "name": "free_cash_flow",
+        "label": "自由现金流",
+        "description": "自由现金流持续为正",
+        "scoring_method": "threshold",
+        "data_source": "yfinance"
+      },
+      {
+        "name": "capex_ratio",
+        "label": "资本支出占比",
+        "description": "资本支出/净利润 < 50%",
+        "threshold": 50,
+        "scoring_method": "threshold",
+        "data_source": "yfinance"
+      }
+    ]
+  },
+  "management_quality": {
+    "weight": 0.20,
+    "criteria": [
+      {
+        "name": "capital_allocation",
+        "label": "资本配置",
+        "description": "管理层配置资本的能力（ROIC）",
+        "scoring_method": "qualitative",
+        "data_source": "manual"
+      },
+      {
+        "name": "shareholder_friendly",
+        "label": "股东友好度",
+        "description": "是否通过分红或回购回报股东",
+        "scoring_method": "qualitative",
+        "data_source": "manual"
+      },
+      {
+        "name": "insider_ownership",
+        "label": "管理层持股",
+        "description": "管理层是否持有大量股份",
+        "scoring_method": "qualitative",
+        "data_source": "manual"
+      },
+      {
+        "name": "candor",
+        "label": "坦诚透明",
+        "description": "年报是否坦诚讨论问题",
+        "scoring_method": "qualitative",
+        "data_source": "ai"
+      }
+    ]
+  },
+  "valuation": {
+    "weight": 0.25,
+    "criteria": [
+      {
+        "name": "pe_ratio",
+        "label": "市盈率",
+        "description": "PE相对历史和行业水平",
+        "scoring_method": "range",
+        "data_source": "yfinance"
+      },
+      {
+        "name": "pb_ratio",
+        "label": "市净率",
+        "description": "PB相对历史和行业水平",
+        "scoring_method": "range",
+        "data_source": "yfinance"
+      },
+      {
+        "name": "margin_of_safety",
+        "label": "安全边际",
+        "description": "当前价格vs内在价值的安全边际 > 25%",
+        "threshold": 25,
+        "scoring_method": "threshold",
+        "data_source": "ai"
+      },
+      {
+        "name": "owner_earnings_yield",
+        "label": "股东盈余收益率",
+        "description": "股东盈余/市值",
+        "scoring_method": "range",
+        "data_source": "ai"
+      }
+    ]
+  }
+}

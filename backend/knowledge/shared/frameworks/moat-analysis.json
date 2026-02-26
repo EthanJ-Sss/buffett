@@ -1,0 +1,44 @@
+{
+  "moat_types": [
+    {
+      "type": "brand",
+      "label": "品牌优势",
+      "description": "消费者愿意为品牌支付溢价",
+      "indicators": ["pricing_power", "brand_recognition", "customer_loyalty"],
+      "examples": ["可口可乐", "苹果", "茅台"]
+    },
+    {
+      "type": "network_effect",
+      "label": "网络效应",
+      "description": "用户越多，产品价值越高",
+      "indicators": ["user_growth", "engagement_metrics", "platform_stickiness"],
+      "examples": ["Visa", "微信", "Google"]
+    },
+    {
+      "type": "cost_advantage",
+      "label": "成本优势",
+      "description": "比竞争对手以更低成本提供产品或服务",
+      "indicators": ["gross_margin_vs_peers", "scale_economics", "process_efficiency"],
+      "examples": ["Costco", "GEICO", "沃尔玛"]
+    },
+    {
+      "type": "switching_cost",
+      "label": "转换成本",
+      "description": "客户更换供应商的成本极高",
+      "indicators": ["customer_retention", "contract_length", "integration_depth"],
+      "examples": ["Oracle", "微软Office", "Bloomberg Terminal"]
+    },
+    {
+      "type": "regulatory",
+      "label": "监管壁垒",
+      "description": "政府许可或法规创造的进入壁垒",
+      "indicators": ["license_requirement", "regulatory_compliance_cost", "approval_difficulty"],
+      "examples": ["铁路", "公用事业", "银行牌照"]
+    }
+  ],
+  "moat_durability": {
+    "widening": "护城河在加深（市场份额增长，定价权增强）",
+    "stable": "护城河稳定（竞争格局无重大变化）",
+    "narrowing": "护城河变窄（新竞争者、技术颠覆、监管变化）"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "terms": [
+    {
+      "term": "Intrinsic Value",
+      "cn_term": "内在价值",
+      "definition": "一家企业在其余下寿命中可以产生的现金流量的折现值。"
+    },
+    {
+      "term": "Margin of Safety",
+      "cn_term": "安全边际",
+      "definition": "内在价值与市场价格之间的差距，用于缓冲估值错误或未来不可预见的风险。"
+    },
+    {
+      "term": "Moat",
+      "cn_term": "护城河",
+      "definition": "企业拥有的持久竞争优势，能保护其利润免受竞争对手侵蚀。"
+    },
+    {
+      "term": "Circle of Competence",
+      "cn_term": "能力圈",
+      "definition": "投资者通过深入研究和经验积累所形成的知识边界，只在边界内做决策。"
+    },
+    {
+      "term": "Mr. Market",
+      "cn_term": "市场先生",
+      "definition": "格雷厄姆创造的比喻，形容股市是一个情绪不稳定、每天报价的合伙人。"
+    },
+    {
+      "term": "Owner Earnings",
+      "cn_term": "股东盈余",
+      "definition": "净利润 + 折旧摊销 - 维持竞争地位所需的资本支出。"
+    },
+    {
+      "term": "Float",
+      "cn_term": "浮存金",
+      "definition": "保险公司收取的保费，在支付理赔前可以用于投资的资金。"
+    },
+    {
+      "term": "Look-through Earnings",
+      "cn_term": "透视盈余",
+      "definition": "不仅包括持股公司分红，还包括其留存收益中归属于伯克希尔的部分。"
+    },
+    {
+      "term": "Cigar Butt Investing",
+      "cn_term": "雪茄烟蒂投资",
+      "definition": "以极低价格买入平庸甚至糟糕的公司，以此获得最后一口免费的利润（巴菲特早期的策略）。"
+    },
+    {
+      "term": "Inversion",
+      "cn_term": "逆向思维",
+      "definition": "通过反向思考问题来寻找解决方案（例如：不想如何成功，先想如何避免失败）。"
+    },
+    {
+      "term": "Lollapalooza Effect",
+      "cn_term": "Lollapalooza效应",
+      "definition": "多种因素共同作用于同一方向，产生巨大的叠加效应。"
+    },
+    {
+      "term": "Mental Models",
+      "cn_term": "思维模型",
+      "definition": "来自不同学科（物理、生物、心理学等）的核心概念，用于理解世界。"
+    },
+    {
+      "term": "Opportunity Cost",
+      "cn_term": "机会成本",
+      "definition": "为了选择某个机会而放弃的其他最佳机会的价值。"
+    },
+    {
+      "term": "Compounding",
+      "cn_term": "复利",
+      "definition": "利息产生利息，随时间推移产生指数级增长。"
+    },
+    {
+      "term": "Value Investing",
+      "cn_term": "价值投资",
+      "definition": "以低于内在价值的价格买入资产的投资策略。"
+    }
+  ]
+}

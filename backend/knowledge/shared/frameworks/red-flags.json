@@ -1,0 +1,54 @@
+{
+  "red_flags": [
+    {
+      "id": "excessive_debt",
+      "severity": "high",
+      "label": "过度负债",
+      "description": "长期负债/股东权益 > 1.0",
+      "buffett_quote": "只有在退潮时，你才能看到谁在裸泳。"
+    },
+    {
+      "id": "frequent_acquisitions",
+      "severity": "medium",
+      "label": "频繁收购",
+      "description": "管理层通过不断收购制造增长假象"
+    },
+    {
+      "id": "declining_moat",
+      "severity": "high",
+      "label": "护城河衰退",
+      "description": "市场份额持续下降，定价权减弱"
+    },
+    {
+      "id": "management_turnover",
+      "severity": "medium",
+      "label": "管理层频繁更换",
+      "description": "CEO/CFO短期内多次更换"
+    },
+    {
+      "id": "accounting_irregularities",
+      "severity": "critical",
+      "label": "会计异常",
+      "description": "频繁更换审计师、重述财报、非GAAP指标滥用"
+    },
+    {
+      "id": "insider_selling",
+      "severity": "medium",
+      "label": "内部人大量抛售",
+      "description": "管理层在业绩公告前大量卖出"
+    },
+    {
+      "id": "capex_addiction",
+      "severity": "medium",
+      "label": "资本开支成瘾",
+      "description": "自由现金流长期为负，不断需要再投资"
+    },
+    {
+      "id": "too_complex",
+      "severity": "medium",
+      "label": "业务过度复杂",
+      "description": "无法用简单语言描述的商业模式",
+      "munger_quote": "如果你觉得某件事太难理解，那就别去碰它。"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "dimensions": [
+    {
+      "id": "capital_allocation",
+      "label": "资本配置能力",
+      "weight": 0.30,
+      "criteria": [
+        "历史ROIC趋势",
+        "收购记录（价格合理性）",
+        "有机增长投资效果",
+        "债务管理水平"
+      ]
+    },
+    {
+      "id": "shareholder_friendly",
+      "label": "股东友好度",
+      "weight": 0.25,
+      "criteria": [
+        "分红政策稳定性",
+        "回购时机（低估时回购）",
+        "信息披露透明度",
+        "少发行新股稀释"
+      ]
+    },
+    {
+      "id": "insider_ownership",
+      "label": "管理层持股",
+      "weight": 0.20,
+      "criteria": [
+        "CEO及高管持股比例",
+        "是否有增持记录",
+        "薪酬结构合理性",
+        "利益是否与股东一致"
+      ]
+    },
+    {
+      "id": "candor",
+      "label": "坦诚透明",
+      "weight": 0.25,
+      "criteria": [
+        "年报是否坦诚讨论问题",
+        "是否承认错误",
+        "财务指引的准确性",
+        "是否使用过多non-GAAP指标掩盖问题"
+      ]
+    }
+  ]
+}

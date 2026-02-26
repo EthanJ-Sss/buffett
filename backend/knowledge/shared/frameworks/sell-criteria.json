@@ -1,0 +1,30 @@
+{
+  "sell_criteria": [
+    {
+      "id": "fundamental_deterioration",
+      "label": "基本面恶化",
+      "description": "护城河被侵蚀、竞争优势消失、管理层品质下降"
+    },
+    {
+      "id": "overvaluation",
+      "label": "严重高估",
+      "description": "当前价格远超内在价值，安全边际为负"
+    },
+    {
+      "id": "better_opportunity",
+      "label": "更好的机会",
+      "description": "发现了明显更优的投资机会，需要资金重新配置"
+    },
+    {
+      "id": "thesis_broken",
+      "label": "投资逻辑不再成立",
+      "description": "当初买入的核心理由已经不再有效"
+    }
+  ],
+  "not_sell_reasons": [
+    "股价短期下跌",
+    "市场整体恐慌",
+    "分析师下调评级",
+    "短期业绩不及预期（但长期逻辑不变）"
+  ]
+}

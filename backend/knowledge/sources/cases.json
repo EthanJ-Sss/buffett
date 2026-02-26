@@ -1,0 +1,20 @@
+{
+  "cases": [
+    {
+      "id": "coca-cola",
+      "company": "Coca-Cola",
+      "investor": "buffett",
+      "outcome": "success",
+      "year_start": 1988,
+      "key_topics": ["brand-moat", "long-term-hold", "consumer-business"]
+    },
+    {
+      "id": "costco",
+      "company": "Costco",
+      "investor": "munger",
+      "outcome": "success",
+      "year_start": 1997,
+      "key_topics": ["scale-advantage", "management-quality", "membership-model"]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "mental_models": [
+    {
+      "id": "compound-interest",
+      "name": "复利效应",
+      "discipline": "mathematics",
+      "file": "mathematics/compound-interest.md",
+      "related_models": ["opportunity-cost", "time-value"],
+      "tags": ["math", "fundamental"]
+    }
+  ],
+  "_template": {
+    "id": "unique identifier",
+    "name": "Chinese name",
+    "discipline": "mathematics|psychology|economics|biology|physics|engineering|statistics|accounting|philosophy|history",
+    "file": "relative path to detail markdown",
+    "related_models": "array of related model ids",
+    "tags": "array of tags"
+  }
+}

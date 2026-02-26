@@ -1,0 +1,24 @@
+{
+  "topics": {
+    "value-investing": {
+      "quotes": [
+        {
+          "id": "price-is-what-you-pay",
+          "text": "Price is what you pay. Value is what you get.",
+          "text_cn": "价格是你所付出的，价值是你所得到的。",
+          "author": "buffett",
+          "source": "Berkshire Hathaway Annual Letter 2008",
+          "year": 2008
+        }
+      ]
+    }
+  },
+  "_template": {
+    "id": "unique quote id",
+    "text": "original English quote",
+    "text_cn": "Chinese translation",
+    "author": "buffett|munger",
+    "source": "specific source reference",
+    "year": "year of the quote"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "speeches": [
+    {
+      "id": "florida-1998",
+      "title": "佛罗里达大学商学院演讲",
+      "speaker": "buffett",
+      "year": 1998,
+      "key_topics": ["circle-of-competence", "temperament", "20-punch-card"]
+    },
+    {
+      "id": "usc-worldly-wisdom",
+      "title": "USC 商学院演讲: 论基本的、普世的智慧",
+      "speaker": "munger",
+      "year": 1994,
+      "key_topics": ["multidisciplinary", "mental-models", "worldly-wisdom"]
+    },
+    {
+      "id": "psychology-of-misjudgment",
+      "title": "人类误判心理学",
+      "speaker": "munger",
+      "year": 1995,
+      "key_topics": ["cognitive-biases", "psychology", "decision-making"]
+    }
+  ]
+}

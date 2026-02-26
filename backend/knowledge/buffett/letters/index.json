@@ -1,0 +1,18 @@
+{
+  "letters": [
+    {
+      "year": 1965,
+      "decade": "1960s",
+      "file": "1960s/1965.md",
+      "key_themes": ["partnership-letters", "value-investing-origins"],
+      "key_quotes": []
+    }
+  ],
+  "_template": {
+    "year": "int",
+    "decade": "string (1960s-2020s)",
+    "file": "relative path to markdown file",
+    "key_themes": "array of theme tags",
+    "key_quotes": "array of notable quotes from this letter"
+  }
+}

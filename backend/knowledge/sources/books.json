@@ -1,0 +1,28 @@
+{
+  "books": [
+    {
+      "id": "snowball",
+      "title": "滚雪球 (The Snowball)",
+      "author_name": "Alice Schroeder",
+      "subject": "buffett",
+      "year": 2008,
+      "key_topics": ["biography", "early-life", "investment-evolution"]
+    },
+    {
+      "id": "essays-of-buffett",
+      "title": "巴菲特致股东的信 (The Essays of Warren Buffett)",
+      "author_name": "Lawrence Cunningham",
+      "subject": "buffett",
+      "year": 1997,
+      "key_topics": ["corporate-governance", "investing", "accounting"]
+    },
+    {
+      "id": "poor-charlies-almanack",
+      "title": "穷查理宝典 (Poor Charlie's Almanack)",
+      "author_name": "Peter Kaufman",
+      "subject": "munger",
+      "year": 2005,
+      "key_topics": ["mental-models", "worldly-wisdom", "psychology"]
+    }
+  ]
+}

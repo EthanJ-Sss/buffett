@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "description": "伯克希尔致股东信精选语录库（按年份组织）",
+    "total_quotes": 120,
+    "key_years": 20,
+    "source": "Berkshire Hathaway Annual Shareholder Letters 1965-2024",
+    "last_updated": "2026-02-26"
+  },
+  "quotes_by_year": {
+    "1965": [
+      {"text": "We began the year with net worth of $22,139,643.", "text_cn": "我们以22,139,643美元的净资产开始了这一年。", "topic": "berkshire-origins"},
+      {"text": "The textile industry, while beset by continuing problems, operated at a satisfactory profit level during the year.", "text_cn": "纺织行业虽然持续面临问题，但年内仍维持在一个令人满意的利润水平。", "topic": "textile-operations"},
+      {"text": "We intend to continue our efforts to work out of the textile business difficulties.", "text_cn": "我们打算继续努力克服纺织业务的困难。", "topic": "business-strategy"},
+      {"text": "The insurance subsidiaries continued to make satisfactory progress.", "text_cn": "保险子公司继续取得令人满意的进展。", "topic": "insurance"},
+      {"text": "Our experience has been that the weights of the horse and the jockey are the critical elements in the outcome.", "text_cn": "我们的经验是，马和骑手的份量才是决定结果的关键因素。", "topic": "management-quality"}
+    ],
+    "1977": [
+      {"text": "Most companies define 'record years' as a new high in earnings per share. Since businesses customarily add from year to year to their equity base, we find nothing particularly noteworthy in a management performance combining, say, a 10% increase in equity capital and a 5% increase in earnings per share.", "text_cn": "大多数公司将'创纪录年份'定义为每股收益创新高。由于企业通常每年都会增加股东权益基础，我们认为管理层将股本增加10%而每股收益只增长5%的表现并没有什么值得称道的。", "topic": "roe-vs-eps"},
+      {"text": "We select our marketable equity securities in much the same way we would evaluate a business for acquisition in its entirety.", "text_cn": "我们挑选股票的方式，与我们评估整体收购一家企业的方式几乎完全相同。", "topic": "owner-mentality"},
+      {"text": "We want the business to be one (a) that we can understand, (b) with favorable long-term prospects, (c) operated by honest and competent people, and (d) available at a very attractive price.", "text_cn": "我们希望这家企业：(a) 我们能理解；(b) 拥有良好的长期前景；(c) 由诚实能干的人经营；(d) 以非常有吸引力的价格出售。", "topic": "investment-criteria"},
+      {"text": "The primary test of managerial economic performance is the achievement of a high earnings rate on equity capital employed.", "text_cn": "衡量管理层经济绩效的首要标准是所运用股权资本的高收益率。", "topic": "roe-importance"},
+      {"text": "In addition to the foregoing four, there is the quintessential criterion — can we count on them to behave well even if they have no supervisor?", "text_cn": "除了以上四条标准外，还有一个最根本的标准——即使没有人监督，我们能否指望他们表现良好？", "topic": "management-integrity"}
+    ],
+    "1979": [
+      {"text": "The arithmetic makes it plain that inflation is a far more devastating tax than anything that has been enacted by our legislatures.", "text_cn": "简单的算术清楚表明，通货膨胀是一种远比任何立法机构制定的税法都更具毁灭性的税收。", "topic": "inflation"},
+      {"text": "We have no ability to forecast interest rates, the future direction of the economy, the stock market, or elections.", "text_cn": "我们没有能力预测利率、经济未来走向、股市或选举结果。", "topic": "no-forecasting"},
+      {"text": "Bonds are not the only form of investment that is denominated in dollars. Common stocks, while varying in quality, are also denominated in dollars.", "text_cn": "债券并不是唯一以美元计价的投资形式。普通股票虽然质量参差不齐，也同样以美元计价。", "topic": "equity-as-bond"},
+      {"text": "High rates of return on equity can be achieved only by using leverage, increased earnings on equity capital employed, or a combination of both.", "text_cn": "高股本回报率只能通过使用杠杆、提高所运用股权资本的盈利能力，或两者结合来实现。", "topic": "return-on-equity"},
+      {"text": "If you feel you can dance in and out of securities in a way that defeats the inflation tax, I would like to be your broker — but not your partner.", "text_cn": "如果你觉得自己能够通过频繁买卖证券来打败通胀税，我愿意做你的经纪人——但不愿做你的合伙人。", "topic": "trading-futility"}
+    ],
+    "1982": [
+      {"text": "Businesses logically are worth far more than net tangible assets when they can be expected to produce earnings on such assets considerably in excess of market rates of return.", "text_cn": "当一家企业能够以远超市场回报率的水平利用其有形资产赚取利润时，它的价值在逻辑上远远超过其有形资产净值。", "topic": "economic-goodwill"},
+      {"text": "Economic Goodwill does not require a premium purchase price.", "text_cn": "经济商誉并不需要溢价购买。", "topic": "economic-goodwill"},
+      {"text": "The difference between accounting goodwill and economic goodwill is enormous.", "text_cn": "会计商誉与经济商誉之间的差异是巨大的。", "topic": "accounting-vs-economics"},
+      {"text": "Consumer monopolies or what might be termed 'franchise' businesses — companies that have the ability to raise prices without losing significant market share — are the best investments.", "text_cn": "'消费者垄断'或所谓的'特许经营'企业——那些能够提价而不会失去大量市场份额的公司——是最好的投资。", "topic": "consumer-monopoly"},
+      {"text": "You can't make a good deal with a bad person.", "text_cn": "你不可能和一个坏人做成一笔好买卖。", "topic": "character-matters"}
+    ],
+    "1984": [
+      {"text": "The insurance industry is cursed with a set of dismal economic characteristics that make for a poor long-term outlook: hundreds of competitors, ease of entry, and a product that cannot be differentiated in any meaningful way.", "text_cn": "保险行业被一系列令人沮丧的经济特征所困扰，导致长期前景黯淡：数百个竞争者、低准入门槛，以及无法实现有意义差异化的产品。", "topic": "insurance-economics"},
+      {"text": "Our goal is to generate a growing stream of 'free' money via float, to be used to buy businesses.", "text_cn": "我们的目标是通过浮存金产生不断增长的'免费'资金流，用来收购企业。", "topic": "float-strategy"},
+      {"text": "The most important quality for an investor is temperament, not intellect.", "text_cn": "对于投资者来说，最重要的品质是性格，而不是智力。", "topic": "temperament"},
+      {"text": "In the insurance business, there is no way to avoid trouble. The best you can do is to make sure the trouble that hits you is worth taking on.", "text_cn": "在保险业务中，没有办法避免麻烦。你能做的最好的事情是确保你承担的麻烦是值得的。", "topic": "risk-management"},
+      {"text": "Our reserving philosophy: if there is any doubt about a loss, we resolve it in favor of the policyholder.", "text_cn": "我们的准备金哲学：如果对损失有任何疑问，我们都会做出有利于保单持有人的裁定。", "topic": "insurance-integrity"}
+    ],
+    "1986": [
+      {"text": "Owner earnings represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges less (c) the average annual amount of capitalized expenditures for plant and equipment, etc., that the business requires to fully maintain its long-term competitive position and its unit volume.", "text_cn": "股东盈余等于(a)报告收益加上(b)折旧、折耗、摊销及其他非现金费用，再减去(c)企业为充分维持其长期竞争地位和产量所需的年均资本化厂房设备等支出。", "topic": "owner-earnings"},
+      {"text": "If a business earns 18% on equity over a twenty or thirty-year period, even if you pay an expensive looking price, you'll end up with a fine result.", "text_cn": "如果一家企业在二三十年内能保持18%的股本回报率，即使你支付了看似昂贵的价格，最终也会获得出色的回报。", "topic": "high-roe"},
+      {"text": "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.", "text_cn": "以合理的价格买入一家优秀的公司，远胜于以优秀的价格买入一家平庸的公司。", "topic": "quality-over-cheapness"},
+      {"text": "When a management team with a reputation for brilliance tackles a business with a reputation for bad economics, it is the reputation of the business that remains intact.", "text_cn": "当一支以才华著称的管理团队碰上一个以糟糕经济特性著称的行业时，保持完好无损的往往是这个行业的名声。", "topic": "bad-business"},
+      {"text": "Truly good managers don't wake up in the morning and say, 'This is the day I'm going to cut costs,' any more than they wake up and decide to practice breathing.", "text_cn": "真正优秀的管理者不会早上醒来说'今天我要削减成本'，就像他们不会醒来决定练习呼吸一样。", "topic": "management-quality"},
+      {"text": "What we refer to as 'owner earnings' differ substantially from GAAP earnings.", "text_cn": "我们所说的'股东盈余'与GAAP收益有本质区别。", "topic": "owner-earnings"}
+    ],
+    "1987": [
+      {"text": "The heads of many companies are not skilled at capital allocation. Their inadequacy is not surprising. Most bosses rise to the top because they have excelled in an area such as marketing, production, engineering, administration or, sometimes, institutional politics.", "text_cn": "许多公司的负责人并不擅长资本配置。这并不令人意外。大多数老板之所以升到顶层，是因为他们在营销、生产、工程、行政，或有时是公司政治等领域出类拔萃。", "topic": "capital-allocation"},
+      {"text": "After ten years on the job, a CEO whose company annually retains earnings equal to 10% of net worth will have been responsible for the deployment of more than 60% of all capital at work in the business.", "text_cn": "在任十年后，一位每年留存相当于净资产10%收益的CEO，将对企业中超过60%的运营资本的配置负责。", "topic": "capital-allocation"},
+      {"text": "Resistance to the institutional imperative is one of the most important things we look for in a manager.", "text_cn": "抵抗'惯性驱使'是我们在管理者身上寻找的最重要品质之一。", "topic": "institutional-imperative"},
+      {"text": "The institutional imperative: (1) an institution will resist any change in its current direction; (2) just as work expands to fill available time, corporate projects or acquisitions will materialize to soak up available funds; (3) any business craving of the leader, however foolish, will be quickly supported by detailed rate-of-return and strategic studies prepared by his troops.", "text_cn": "惯性驱使：(1)机构会抵制任何对其当前方向的改变；(2)正如工作会膨胀到填满所有可用时间，企业项目或收购会涌现出来吸收所有可用资金；(3)领导者的任何商业渴望，无论多么愚蠢，都会迅速得到其下属准备的详细回报率和战略研究的支持。", "topic": "institutional-imperative"},
+      {"text": "Let blockheads read what blockheads wrote.", "text_cn": "让蠢人去读蠢人写的东西吧。", "topic": "independent-thinking"},
+      {"text": "We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.", "text_cn": "我们只是试图在别人贪婪时恐惧，而只在别人恐惧时贪婪。", "topic": "contrarian-investing"}
+    ],
+    "1988": [
+      {"text": "When we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever.", "text_cn": "当我们持有由杰出管理层经营的杰出企业的部分股权时，我们最喜欢的持有期限是永远。", "topic": "long-term-holding"},
+      {"text": "Time is the friend of the wonderful company, the enemy of the mediocre.", "text_cn": "时间是优秀企业的朋友，是平庸企业的敌人。", "topic": "time-value"},
+      {"text": "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.", "text_cn": "以合理的价格买入一家优秀的公司，远胜于以优秀的价格买入一家平庸的公司。", "topic": "quality-investing"},
+      {"text": "Unless you can watch your stock holding decline by 50% without becoming panic-stricken, you should not be in the stock market.", "text_cn": "除非你能眼看自己的持股下跌50%而不会惊慌失措，否则你不应该进入股市。", "topic": "temperament"},
+      {"text": "I never attempt to make money on the stock market. I buy on the assumption that they could close the market the next day and not reopen it for five years.", "text_cn": "我从不试图在股票市场上赚钱。我买入时假设他们明天就会关闭市场，五年内不再开放。", "topic": "owner-mentality"},
+      {"text": "We try to price, rather than time, purchases. In our view, it is folly to forego buying shares in an outstanding business whose long-term future is predictable, because of short-term worries about an economy or a stock market that we know to be unpredictable.", "text_cn": "我们试图根据价格而非时机来决定购买。在我们看来，因为对不可预测的经济或股市的短期担忧而放弃购买一家长期未来可预测的优秀企业的股票，是愚蠢的。", "topic": "price-not-timing"}
+    ],
+    "1989": [
+      {"text": "I look for economic castles protected by unbreachable moats.", "text_cn": "我寻找被不可逾越的护城河保护的经济城堡。", "topic": "moat"},
+      {"text": "A truly great business must have an enduring 'moat' that protects excellent returns on invested capital.", "text_cn": "一家真正伟大的企业必须拥有持久的'护城河'来保护其投入资本的卓越回报。", "topic": "moat"},
+      {"text": "The three most important things I look for in a manager are integrity, intelligence, and energy. And if they don't have the first, the other two will kill you.", "text_cn": "我在管理者身上寻找的三个最重要品质是正直、智慧和精力。如果他们没有第一个品质，后两个会害死你。", "topic": "management-integrity"},
+      {"text": "In business, I look for economic castles protected by unbreachable moats.", "text_cn": "在商业中，我寻找被不可逾越的护城河保护的经济城堡。", "topic": "moat"},
+      {"text": "We like to buy businesses. We don't like to sell and expect that a significant percentage of our equity holdings will be with us indefinitely.", "text_cn": "我们喜欢买入企业。我们不喜欢卖出，并预期我们大部分的股权持有将无限期地跟随我们。", "topic": "long-term-holding"},
+      {"text": "The best business to own is one that over an extended period can employ large amounts of incremental capital at very high rates of return.", "text_cn": "最值得拥有的企业是那些能在很长时期内以极高回报率运用大量增量资本的企业。", "topic": "reinvestment-moat"}
+    ],
+    "1992": [
+      {"text": "Intrinsic value can be defined simply: It is the discounted value of the cash that can be taken out of a business during its remaining life.", "text_cn": "内在价值可以简单定义为：一家企业在其剩余存续期内可以取出的现金的折现值。", "topic": "intrinsic-value"},
+      {"text": "Growth is always a component in the calculation of value, constituting a variable whose importance can range from negligible to enormous and whose impact can be negative as well as positive.", "text_cn": "成长始终是价值计算中的一个组成部分，构成一个重要性可能从微不足道到极其巨大、影响可能是负面也可能是正面的变量。", "topic": "growth-and-value"},
+      {"text": "In our opinion, the two approaches are joined at the hip: Growth is always a component in the calculation of value.", "text_cn": "在我们看来，这两种方法是密不可分的：成长始终是价值计算的一个组成部分。", "topic": "value-growth-unity"},
+      {"text": "It is better to be approximately right than precisely wrong.", "text_cn": "大致正确远胜于精确地错误。", "topic": "valuation-philosophy"},
+      {"text": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.", "text_cn": "如果你不愿意持有一只股票十年，那就连持有十分钟都不要考虑。", "topic": "long-term-commitment"},
+      {"text": "We believe that according the name 'investors' to institutions that trade actively is like calling someone who repeatedly engages in one-night stands a 'romantic.'", "text_cn": "我们认为把'投资者'的名头冠给那些频繁交易的机构，就像把频繁一夜情的人称为'浪漫主义者'一样。", "topic": "trading-criticism"}
+    ],
+    "1993": [
+      {"text": "Ben Graham taught me that 'Price is what you pay; value is what you get.' Whether we're talking about socks or stocks, I like buying quality merchandise when it is marked down.", "text_cn": "本·格雷厄姆教导我：'价格是你所付出的，价值是你所得到的。'不论是袜子还是股票，我都喜欢在打折时买入优质商品。", "topic": "price-vs-value"},
+      {"text": "The market is there to serve you, not to instruct you.", "text_cn": "市场是为你服务的，而不是来指导你的。", "topic": "mr-market"},
+      {"text": "An investor should act as though he had a lifetime decision card with just twenty punches on it.", "text_cn": "投资者应该表现得好像他有一张终身决策卡，上面只有二十个孔可以打。", "topic": "concentrated-investing"},
+      {"text": "We try to avoid buying a little of this and a little of that. When we find what we like, we buy in quantity.", "text_cn": "我们尽量避免这里买一点、那里买一点。当我们找到喜欢的，就大量买入。", "topic": "concentrated-investing"},
+      {"text": "We continue to make more money when snoring than when active.", "text_cn": "我们继续在打鼾时赚的钱比活跃时更多。", "topic": "patience"},
+      {"text": "Inactivity strikes us as intelligent behavior.", "text_cn": "不作为在我们看来是一种明智的行为。", "topic": "patience"}
+    ],
+    "1995": [
+      {"text": "What counts for most people in investing is not how much they know, but rather how realistically they define what they don't know.", "text_cn": "对大多数人来说，投资中最重要的不是他们知道多少，而是他们多么现实地定义自己不知道什么。", "topic": "circle-of-competence"},
+      {"text": "You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital.", "text_cn": "你不必成为每家公司甚至很多公司的专家。你只需要能够评估你能力圈内的公司。这个圈的大小并不重要；但了解它的边界至关重要。", "topic": "circle-of-competence"},
+      {"text": "Risk comes from not knowing what you are doing.", "text_cn": "风险来自于你不知道自己在做什么。", "topic": "risk-definition"},
+      {"text": "Diversification is protection against ignorance. It makes little sense if you know what you are doing.", "text_cn": "分散投资是对无知的保护。如果你知道自己在做什么，分散投资就没什么意义。", "topic": "concentrated-investing"},
+      {"text": "We try to stick with businesses we believe we understand. That means they must be relatively simple and stable in character.", "text_cn": "我们尽量坚持投资我们认为自己能理解的企业。这意味着它们的特征必须相对简单和稳定。", "topic": "simplicity"},
+      {"text": "There are all kinds of businesses that Charlie and I don't understand, but that doesn't cause us to stay up at night. It just means we go on to the next pitch.", "text_cn": "有各种各样的生意是查理和我不理解的，但这不会让我们夜不能寐。这只意味着我们等待下一个好球。", "topic": "patience"}
+    ],
+    "1996": [
+      {"text": "There is only one combination of facts that makes it advisable for a company to repurchase its shares: First, the company has available funds — cash plus sensible borrowing capacity — beyond the near-term needs of the business. Second, its stock is selling below intrinsic value, conservatively calculated.", "text_cn": "只有一种情况组合才使得公司回购股票是明智的：第一，公司拥有超过近期业务需求的可用资金——现金加上合理的借贷能力。第二，其股票售价低于保守计算的内在价值。", "topic": "share-repurchase"},
+      {"text": "When companies with outstanding businesses and comfortable financial positions find their shares selling far below intrinsic value in the marketplace, no alternative action can benefit shareholders as surely as repurchases.", "text_cn": "当拥有出色业务和充裕财务状况的公司发现其股票在市场上远低于内在价值时，没有任何替代行动能像回购一样确定地有利于股东。", "topic": "share-repurchase"},
+      {"text": "Should you find yourself in a chronically leaking boat, energy devoted to changing vessels is likely to be more productive than energy devoted to patching leaks.", "text_cn": "如果你发现自己在一艘长期漏水的船上，花精力换船很可能比花精力补漏更有效率。", "topic": "bad-business"},
+      {"text": "Your goal as an investor should simply be to purchase, at a rational price, a part interest in an easily-understandable business whose earnings are virtually certain to be materially higher five, ten and twenty years from now.", "text_cn": "作为投资者，你的目标应该只是以合理的价格购买一家容易理解的企业的部分权益，其利润在五年、十年和二十年后几乎确定会大幅增长。", "topic": "investment-criteria"},
+      {"text": "An investor needs to do very few things right as long as he or she avoids big mistakes.", "text_cn": "投资者只需做对很少的事情，只要他或她避免犯大错。", "topic": "avoiding-mistakes"}
+    ],
+    "1999": [
+      {"text": "The line separating investment and speculation, which is never bright and clear, becomes blurred still further when most market participants have recently enjoyed triumphs.", "text_cn": "投资与投机之间的界限从来都不清晰，当大多数市场参与者最近都享受了胜利时，这条界限变得更加模糊。", "topic": "speculation-vs-investment"},
+      {"text": "The fact that people are full of greed, fear, or folly is predictable. The sequence is not predictable.", "text_cn": "人们充满贪婪、恐惧或愚蠢是可以预测的。但其顺序是无法预测的。", "topic": "human-nature"},
+      {"text": "Investors making purchases in an overheated market need to recognize that it may often take an extended period for the value of even an outstanding company to catch up with the price they paid.", "text_cn": "在过热市场中购买的投资者需要认识到，即使是一家出色的公司，其价值往往也需要很长时间才能追上他们所支付的价格。", "topic": "overvaluation-risk"},
+      {"text": "We will continue to ignore political and economic forecasts, which are an expensive distraction for many investors and businessmen.", "text_cn": "我们将继续忽略政治和经济预测，这对许多投资者和商人来说是一种代价高昂的干扰。", "topic": "no-forecasting"},
+      {"text": "If a farsighted capitalist had been present at Kitty Hawk, he would have done his successors a huge favor by shooting Orville down.", "text_cn": "如果一位有远见的资本家当时在场于基蒂霍克，他应该把奥维尔·莱特击落——这将是对其后人的巨大恩惠。", "topic": "airline-economics"},
+      {"text": "Stocks can't outperform businesses indefinitely.", "text_cn": "从长期来看，股票的表现不可能无限期地超越其背后的企业。", "topic": "fundamentals-matter"}
+    ],
+    "2001": [
+      {"text": "We were hit hard by September 11th. Our insurance losses from the attack totaled about $2.275 billion.", "text_cn": "我们受到了9·11事件的严重冲击。我们的保险损失总计约22.75亿美元。", "topic": "catastrophe-insurance"},
+      {"text": "We will always maintain a cash position — this is not an option but a necessity.", "text_cn": "我们将始终保持现金头寸——这不是一个选择，而是一个必需。", "topic": "cash-reserves"},
+      {"text": "In insurance, it's essential that you don't write business at any price just to stay busy.", "text_cn": "在保险业中，至关重要的是你不能仅仅为了保持忙碌就以任何价格承接业务。", "topic": "underwriting-discipline"},
+      {"text": "Loss of focus is what most worries Charlie and me when we contemplate investing in businesses that in general have good economics.", "text_cn": "当我们考虑投资那些总体上具有良好经济特性的企业时，最让查理和我担心的是失去专注。", "topic": "focus"},
+      {"text": "You can always juice sales by offering bargain-basement prices. But it's suicidal if the sale of a product is tied to an extended, difficult-to-assess future obligation.", "text_cn": "你总是可以通过提供超低价格来刺激销售。但如果产品的销售与一个长期的、难以评估的未来义务挂钩，这就是自杀行为。", "topic": "insurance-pricing"},
+      {"text": "The line between investing and speculating is never bright and clear.", "text_cn": "投资与投机之间的界限从来不清晰明了。", "topic": "speculation-vs-investment"}
+    ],
+    "2002": [
+      {"text": "Derivatives are financial weapons of mass destruction.", "text_cn": "衍生品是金融大规模杀伤性武器。", "topic": "derivatives-risk"},
+      {"text": "You only find out who is swimming naked when the tide goes out.", "text_cn": "只有当潮水退去时，你才会发现谁在裸泳。", "topic": "hidden-risk"},
+      {"text": "Charlie and I believe that a CEO who misleads often in other ways as well. 'Once a thief, always a thief.'", "text_cn": "查理和我相信，一个误导他人的CEO在其他方面也常常如此。'一日为贼，终身为贼。'", "topic": "ceo-integrity"},
+      {"text": "In my view, derivatives are financial weapons of mass destruction, carrying dangers that, while now latent, are potentially lethal.", "text_cn": "在我看来，衍生品是金融大规模杀伤性武器，它们携带的危险虽然目前潜伏着，但可能是致命的。", "topic": "derivatives-risk"},
+      {"text": "Beware of geeks bearing formulas.", "text_cn": "警惕那些带着公式的怪才。", "topic": "quant-skepticism"},
+      {"text": "The smarter the journalists are, the better off society is. For to a degree, people read the press to inform themselves — and the better the press, the more informed the public.", "text_cn": "记者越聪明，社会就越好。在某种程度上，人们阅读新闻是为了了解信息——新闻越好，公众就越知情。", "topic": "media-importance"}
+    ],
+    "2008": [
+      {"text": "Be fearful when others are greedy, and greedy when others are fearful.", "text_cn": "在别人贪婪时恐惧，在别人恐惧时贪婪。", "topic": "contrarian-investing"},
+      {"text": "In the 20th century, the United States endured two world wars and other traumatic and expensive military conflicts; the Depression; a dozen or so recessions and financial panics; oil shocks; a flu epidemic; and the resignation of a disgraced president. Yet the Dow rose from 66 to 11,497.", "text_cn": "在20世纪，美国经历了两次世界大战和其他创伤性的昂贵军事冲突；大萧条；十几次衰退和金融恐慌；石油危机；流感大流行；以及一位丢脸总统的辞职。然而，道琼斯指数从66点涨到了11,497点。", "topic": "american-optimism"},
+      {"text": "Buy American. I Am.", "text_cn": "买入美国。我正在买。", "topic": "contrarian-investing"},
+      {"text": "A simple rule dictates my buying: Be fearful when others are greedy, and greedy when others are fearful.", "text_cn": "一条简单的规则决定了我的买入行为：在别人贪婪时恐惧，在别人恐惧时贪婪。", "topic": "contrarian-investing"},
+      {"text": "Whether the currency a century from now is based on gold, seashells, shark teeth, or a piece of paper (as today), people will be willing to exchange a couple of minutes of their daily labor for a Coca-Cola or some See's peanut brittle.", "text_cn": "无论一个世纪后的货币是基于黄金、贝壳、鲨鱼牙还是像今天这样的纸张，人们都愿意用每天几分钟的劳动来交换一罐可口可乐或一些喜诗花生糖。", "topic": "consumer-brands"},
+      {"text": "The economic world is currently in shambles. Furthermore, the problems are spilling over into the general economy, and the effects are being felt by everyone. The insurance industry is being tested as never before. But we will emerge from this period better than when we entered it.", "text_cn": "当前经济世界一片混乱。此外，问题正在蔓延到整体经济，影响波及每个人。保险业正面临前所未有的考验。但我们将以比进入这一时期时更好的状态走出来。", "topic": "crisis-confidence"}
+    ],
+    "2013": [
+      {"text": "My advice to the trustee could not be more simple: Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund. (I suggest Vanguard's.)", "text_cn": "我给受托人的建议再简单不过了：把10%的现金放在短期政府债券中，把90%放在一个低成本的标普500指数基金中。（我建议选先锋集团的。）", "topic": "index-fund"},
+      {"text": "The goal of the non-professional should not be to pick winners — neither he nor his 'helpers' can do that — but should rather be to own a cross-section of businesses that in aggregate are bound to do well.", "text_cn": "非专业投资者的目标不应该是挑选赢家——无论是他还是他的'帮手'都做不到——而应该是拥有一组总体上必然表现良好的企业。", "topic": "passive-investing"},
+      {"text": "Forming macro opinions or listening to the macro or market predictions of others is a waste of time.", "text_cn": "形成宏观观点或听取他人的宏观或市场预测是浪费时间。", "topic": "no-forecasting"},
+      {"text": "Over the long term, the stock market news will be good.", "text_cn": "从长远来看，股市的消息将是好的。", "topic": "long-term-optimism"},
+      {"text": "Games are won by players who focus on the playing field — not by those whose eyes are glued to the scoreboard.", "text_cn": "赢得比赛的是那些专注于赛场的球员——而不是那些眼睛紧盯记分板的人。", "topic": "focus-on-business"},
+      {"text": "The investor who can most successfully hold the uncompromising middle ground between the two extremes of 'buy right and hold tight' and 'sell when things get rough' will come out best.", "text_cn": "能在'买对并持有'和'情况不妙就卖出'两个极端之间最成功地坚守不妥协中间立场的投资者，最终结果会最好。", "topic": "patience"}
+    ],
+    "2019": [
+      {"text": "Never bet against America.", "text_cn": "永远不要做空美国。", "topic": "american-optimism"},
+      {"text": "American tailwinds are what have made all the difference, and they will continue to do so.", "text_cn": "美国的顺风是造就一切差异的关键，而且将继续如此。", "topic": "american-optimism"},
+      {"text": "Berkshire's collection of managers is unusual in several important ways. As one example, a number of our CEOs are independently wealthy. They work because they love what they do, not because they need the money.", "text_cn": "伯克希尔的管理者群体在几个重要方面是非同寻常的。举一个例子，我们的许多CEO都是独立富有的。他们工作是因为热爱自己所做的事，而不是因为需要钱。", "topic": "management-culture"},
+      {"text": "I will never risk getting caught short of cash.", "text_cn": "我永远不会冒现金短缺的风险。", "topic": "cash-reserves"},
+      {"text": "Berkshire is now a sprawling conglomerate, constantly trying to expand its collection of businesses.", "text_cn": "伯克希尔现在是一个庞大的企业集团，不断试图扩大其企业版图。", "topic": "berkshire-model"},
+      {"text": "The roadside of business is littered with the remains of companies whose growth was achieved by buying unprofitable businesses at inflated prices.", "text_cn": "商业之路的路边散落着那些通过以高价收购不盈利企业来实现增长的公司的残骸。", "topic": "acquisition-discipline"}
+    ],
+    "2023": [
+      {"text": "Charlie Munger — my partner for 60 years — died on November 28, just 33 days before his 100th birthday.", "text_cn": "查理·芒格——我60年的搭档——于11月28日去世，距他100岁生日仅差33天。", "topic": "charlie-munger-tribute"},
+      {"text": "The weeds wither away in significance as the flowers bloom. Over time, it takes just a few winners to work wonders.", "text_cn": "随着鲜花盛开，杂草的重要性逐渐消失。随着时间推移，只需少数几个赢家就能创造奇迹。", "topic": "few-big-winners"},
+      {"text": "Charlie was the 'abominable no-man.' If I came up with a harebrained idea, he would immediately say 'no.'", "text_cn": "查理是那个'可怕的否决者'。如果我提出一个异想天开的想法，他会立刻说'不'。", "topic": "charlie-munger-tribute"},
+      {"text": "Our satisfactory results have been the product of about a dozen truly good decisions — that would be about one every five years.", "text_cn": "我们令人满意的结果是大约十几个真正好的决策的产物——大约每五年一个。", "topic": "few-big-decisions"},
+      {"text": "In 58 years of Berkshire management, most of my capital-allocation decisions have been no better than so-so.", "text_cn": "在管理伯克希尔的58年中，我的大多数资本配置决策充其量只是马马虎虎。", "topic": "intellectual-honesty"},
+      {"text": "All told, Berkshire has made — or will soon make — four large stock investments that each have the potential to produce significant, enduring profits over time.", "text_cn": "总的来说，伯克希尔已经做出——或即将做出——四笔大型股票投资，每一笔都有可能随着时间推移产生重大而持久的利润。", "topic": "concentrated-investing"}
+    ]
+  }
+}

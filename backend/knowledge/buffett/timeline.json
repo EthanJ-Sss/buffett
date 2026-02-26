@@ -1,0 +1,349 @@
+{
+  "timeline": [
+    {
+      "year": 1930,
+      "event": "出生于内布拉斯加州奥马哈，父亲霍华德·巴菲特是股票经纪人",
+      "category": "personal"
+    },
+    {
+      "year": 1936,
+      "event": "6岁开始挨家挨户推销口香糖和可口可乐，展现早期商业天赋",
+      "category": "personal"
+    },
+    {
+      "year": 1941,
+      "event": "11岁买入人生第一只股票Cities Service优先股，以38美元买入、40美元卖出——后涨至200美元，初尝投资教训",
+      "category": "investing"
+    },
+    {
+      "year": 1943,
+      "event": "13岁递送《华盛顿邮报》报纸，同时报税并申报自行车折旧",
+      "category": "personal"
+    },
+    {
+      "year": 1944,
+      "event": "14岁用积攒的1200美元购买40英亩农田出租",
+      "category": "investing"
+    },
+    {
+      "year": 1945,
+      "event": "高中期间与同学合伙经营弹球机生意，放置在理发店中",
+      "category": "career"
+    },
+    {
+      "year": 1947,
+      "event": "高中毕业，已积累约5000美元储蓄（相当于今天约6.5万美元）",
+      "category": "education"
+    },
+    {
+      "year": 1947,
+      "event": "进入宾夕法尼亚大学沃顿商学院学习",
+      "category": "education"
+    },
+    {
+      "year": 1949,
+      "event": "转学至内布拉斯加大学林肯分校，一年内完成学位",
+      "category": "education"
+    },
+    {
+      "year": 1949,
+      "event": "阅读本杰明·格雷厄姆《聪明的投资者》，称之为'一生中读过的最伟大的投资书籍'",
+      "category": "education"
+    },
+    {
+      "year": 1950,
+      "event": "进入哥伦比亚大学商学院，师从本杰明·格雷厄姆和大卫·多德",
+      "category": "education"
+    },
+    {
+      "year": 1951,
+      "event": "周六拜访GEICO总部，遇见洛里默·戴维森（后来的CEO），深入了解保险业务模式",
+      "category": "investing"
+    },
+    {
+      "year": 1951,
+      "event": "获得哥伦比亚大学经济学硕士学位，是格雷厄姆唯一给出A+成绩的学生",
+      "category": "education"
+    },
+    {
+      "year": 1951,
+      "event": "回到奥马哈在父亲的证券公司Buffett-Falk & Co.担任投资销售员",
+      "category": "career"
+    },
+    {
+      "year": 1952,
+      "event": "与苏珊·汤普森结婚",
+      "category": "personal"
+    },
+    {
+      "year": 1954,
+      "event": "加入格雷厄姆-纽曼公司，年薪12000美元，直接在导师格雷厄姆手下工作",
+      "category": "career"
+    },
+    {
+      "year": 1956,
+      "event": "格雷厄姆退休后，巴菲特回到奥马哈成立巴菲特合伙公司，初始资金10.5万美元",
+      "category": "career"
+    },
+    {
+      "year": 1957,
+      "event": "管理3个合伙企业，个人资产超过30万美元",
+      "category": "career"
+    },
+    {
+      "year": 1959,
+      "event": "经朋友介绍首次与查理·芒格见面，两人一见如故，开启长达65年的传奇合作",
+      "category": "personal"
+    },
+    {
+      "year": 1961,
+      "event": "合伙企业资产突破百万美元大关",
+      "category": "career"
+    },
+    {
+      "year": 1962,
+      "event": "开始以每股7-8美元的价格买入伯克希尔·哈撒韦（一家新英格兰纺织厂）股票",
+      "category": "investing"
+    },
+    {
+      "year": 1962,
+      "event": "合伙企业资产达到720万美元，个人资产超过100万美元",
+      "category": "career"
+    },
+    {
+      "year": 1964,
+      "event": "美国运通因色拉油丑闻股价暴跌，巴菲特投入合伙企业40%资金重仓买入",
+      "category": "investing"
+    },
+    {
+      "year": 1965,
+      "event": "取得伯克希尔·哈撒韦控制权，成为董事长（后称买入纺织厂为'最愚蠢的决定之一'）",
+      "category": "career"
+    },
+    {
+      "year": 1967,
+      "event": "通过伯克希尔收购国民赔偿保险公司(National Indemnity)，正式进入保险业，开创'浮存金'投资模式",
+      "category": "investing"
+    },
+    {
+      "year": 1969,
+      "event": "解散巴菲特合伙公司，13年间年化复合收益率29.5%，远超道琼斯指数",
+      "category": "career"
+    },
+    {
+      "year": 1970,
+      "event": "伯克希尔·哈撒韦年度致股东信开始成为投资界必读经典",
+      "category": "speech"
+    },
+    {
+      "year": 1971,
+      "event": "购入奥马哈太阳报（Sun Newspapers of Omaha），涉足媒体行业",
+      "category": "investing"
+    },
+    {
+      "year": 1972,
+      "event": "以2500万美元收购喜诗糖果(See's Candies)，标志投资哲学从'烟蒂股'向优质企业的重大转变",
+      "category": "investing"
+    },
+    {
+      "year": 1973,
+      "event": "华盛顿邮报因水门事件股价大跌，巴菲特以1060万美元买入，最终获利超过100倍",
+      "category": "investing"
+    },
+    {
+      "year": 1976,
+      "event": "GEICO濒临破产，巴菲特大量买入其股票，坚信其商业模式的长期价值",
+      "category": "investing"
+    },
+    {
+      "year": 1977,
+      "event": "伯克希尔以3250万美元收购《布法罗晚报》(Buffalo Evening News)",
+      "category": "investing"
+    },
+    {
+      "year": 1979,
+      "event": "伯克希尔股价首次突破每股1000美元",
+      "category": "market"
+    },
+    {
+      "year": 1983,
+      "event": "以6000万美元收购内布拉斯加家具城(Nebraska Furniture Mart)，被创始人B夫人的企业家精神所折服",
+      "category": "investing"
+    },
+    {
+      "year": 1985,
+      "event": "关闭伯克希尔纺织厂业务，承认纺织业是一个'经济绝境'，完成向控股公司的彻底转型",
+      "category": "career"
+    },
+    {
+      "year": 1986,
+      "event": "伯克希尔股价突破每股3000美元",
+      "category": "market"
+    },
+    {
+      "year": 1987,
+      "event": "投资7亿美元购入所罗门兄弟公司12%的可转换优先股",
+      "category": "investing"
+    },
+    {
+      "year": 1988,
+      "event": "斥资超过10亿美元买入可口可乐6.2%的股份，成为其最大股东",
+      "category": "investing"
+    },
+    {
+      "year": 1989,
+      "event": "投资6亿美元购入吉列公司(Gillette)可转换优先股",
+      "category": "investing"
+    },
+    {
+      "year": 1990,
+      "event": "伯克希尔股价首次突破每股7000美元，巴菲特成为亿万富翁",
+      "category": "market"
+    },
+    {
+      "year": 1991,
+      "event": "所罗门兄弟国债交易丑闻爆发，巴菲特临危受命出任临时董事长兼CEO，稳定局面",
+      "category": "career"
+    },
+    {
+      "year": 1993,
+      "event": "伯克希尔股价首次突破每股16000美元",
+      "category": "market"
+    },
+    {
+      "year": 1996,
+      "event": "以23亿美元完全收购GEICO保险公司，实现45年前的'初恋'夙愿",
+      "category": "investing"
+    },
+    {
+      "year": 1996,
+      "event": "发行B类股票，让更多中小投资者能够拥有伯克希尔股份",
+      "category": "career"
+    },
+    {
+      "year": 1998,
+      "event": "以220亿美元收购通用再保险(General Re)，大幅扩展保险帝国",
+      "category": "investing"
+    },
+    {
+      "year": 1998,
+      "event": "在佛罗里达大学发表著名演讲，详述投资哲学与人生智慧",
+      "category": "speech"
+    },
+    {
+      "year": 1999,
+      "event": "互联网泡沫期间拒绝投资科技股，被媒体批评为'过时了'，《巴伦周刊》封面标题'沃伦，你怎么了？'",
+      "category": "market"
+    },
+    {
+      "year": 2000,
+      "event": "互联网泡沫破裂，证明巴菲特的谨慎是正确的",
+      "category": "market"
+    },
+    {
+      "year": 2002,
+      "event": "在年度致股东信中警告衍生品是'金融大规模杀伤性武器'",
+      "category": "speech"
+    },
+    {
+      "year": 2003,
+      "event": "收购Clayton Homes（预制房屋制造商），进入住房市场",
+      "category": "investing"
+    },
+    {
+      "year": 2004,
+      "event": "妻子苏珊去世，此前两人虽已分居但关系密切",
+      "category": "personal"
+    },
+    {
+      "year": 2006,
+      "event": "宣布将捐出99%的个人财富给慈善事业，其中大部分捐给比尔及梅琳达·盖茨基金会",
+      "category": "personal"
+    },
+    {
+      "year": 2006,
+      "event": "与阿斯特丽德·门克斯再婚",
+      "category": "personal"
+    },
+    {
+      "year": 2008,
+      "event": "金融危机期间在《纽约时报》发表'Buy American. I Am.'（买入美国，我正在这么做），振奋市场信心",
+      "category": "speech"
+    },
+    {
+      "year": 2008,
+      "event": "以50亿美元投资高盛优先股（附带认股权证），50亿美元投资通用电气",
+      "category": "investing"
+    },
+    {
+      "year": 2008,
+      "event": "以620亿美元净资产登顶《福布斯》全球首富",
+      "category": "personal"
+    },
+    {
+      "year": 2009,
+      "event": "以440亿美元收购伯灵顿北方圣太菲铁路(BNSF)，称其为'对美国经济未来的全押注'",
+      "category": "investing"
+    },
+    {
+      "year": 2010,
+      "event": "与比尔·盖茨共同发起'捐赠誓言'(Giving Pledge)，号召亿万富翁捐出大部分财富",
+      "category": "personal"
+    },
+    {
+      "year": 2011,
+      "event": "投资超过100亿美元买入IBM股票，后来承认这是一个错误判断",
+      "category": "investing"
+    },
+    {
+      "year": 2013,
+      "event": "与3G资本合作以280亿美元收购亨氏食品(H.J. Heinz)",
+      "category": "investing"
+    },
+    {
+      "year": 2016,
+      "event": "开始大举买入苹果公司股票，称其为'一家令人难以置信的公司'",
+      "category": "investing"
+    },
+    {
+      "year": 2018,
+      "event": "苹果成为伯克希尔最大持仓，持有约5%的流通股",
+      "category": "investing"
+    },
+    {
+      "year": 2020,
+      "event": "新冠疫情初期清仓全部航空股（达美、美联航、西南、美国航空），承认判断失误",
+      "category": "investing"
+    },
+    {
+      "year": 2020,
+      "event": "投资超过60亿美元买入日本五大商社（伊藤忠、丸红、三菱、三井、住友）股票",
+      "category": "investing"
+    },
+    {
+      "year": 2021,
+      "event": "伯克希尔股价首次突破每股50万美元",
+      "category": "market"
+    },
+    {
+      "year": 2023,
+      "event": "挚友与合伙人查理·芒格以99岁高龄辞世，巴菲特称'没有查理的灵感、智慧和参与，伯克希尔不可能建成今天的样子'",
+      "category": "personal"
+    },
+    {
+      "year": 2024,
+      "event": "大幅减持苹果仓位，伯克希尔现金储备突破3000亿美元，创历史纪录",
+      "category": "investing"
+    },
+    {
+      "year": 2024,
+      "event": "伯克希尔市值首次突破1万亿美元",
+      "category": "market"
+    },
+    {
+      "year": 2025,
+      "event": "宣布年底卸任CEO，由格雷格·阿贝尔接任，结束60年的伯克希尔掌舵生涯",
+      "category": "career"
+    }
+  ]
+}

@@ -3,22 +3,802 @@
     "value-investing": {
       "quotes": [
         {
-          "id": "price-is-what-you-pay",
+          "id": "vi-price-value",
           "text": "Price is what you pay. Value is what you get.",
           "text_cn": "价格是你所付出的，价值是你所得到的。",
           "author": "buffett",
-          "source": "Berkshire Hathaway Annual Letter 2008",
+          "source": "Berkshire Annual Letter 2008",
+          "year": 2008
+        },
+        {
+          "id": "vi-wonderful-fair",
+          "text": "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.",
+          "text_cn": "以合理的价格买入一家优秀的公司，远远好过以极低的价格买入一家平庸的公司。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1989",
+          "year": 1989
+        },
+        {
+          "id": "vi-intrinsic-value",
+          "text": "Intrinsic value can be defined simply: It is the discounted value of the cash that can be taken out of a business during its remaining life.",
+          "text_cn": "内在价值的定义很简单：它是一家企业在其剩余寿命中可以产生的现金的折现值。",
+          "author": "buffett",
+          "source": "Berkshire Owner's Manual 1996",
+          "year": 1996
+        },
+        {
+          "id": "vi-margin-of-safety",
+          "text": "You don't try to buy businesses worth $83 million for $80 million. You leave yourself an enormous margin of safety.",
+          "text_cn": "你不会试图以8000万美元去买价值8300万美元的企业。你要给自己留下巨大的安全边际。",
+          "author": "buffett",
+          "source": "Speech at University of Florida 1998",
+          "year": 1998
+        },
+        {
+          "id": "vi-rule-one",
+          "text": "Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.",
+          "text_cn": "规则一：永远不要亏钱。规则二：永远不要忘记规则一。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "vi-waiting-for-pitch",
+          "text": "The stock market is a no-called-strike game. You don't have to swing at everything — you can wait for your pitch.",
+          "text_cn": "股票市场是一场没有三振出局的棒球赛。你不必每球必挥——你可以等待属于你的好球。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1997",
+          "year": 1997
+        },
+        {
+          "id": "vi-buy-business",
+          "text": "I am a better investor because I am a businessman, and a better businessman because I am an investor.",
+          "text_cn": "因为我是商人，所以我是更好的投资者；因为我是投资者，所以我是更好的商人。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1987",
+          "year": 1987
+        },
+        {
+          "id": "vi-owner-mentality",
+          "text": "We don't buy stocks, we buy businesses. We buy pieces of businesses.",
+          "text_cn": "我们不买股票，我们买企业。我们买的是企业的一部分。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 1995",
+          "year": 1995
+        },
+        {
+          "id": "vi-business-school",
+          "text": "You only have to do a very few things right in your life so long as you don't do too many things wrong.",
+          "text_cn": "在你的一生中，你只需要做对很少几件事，只要你不做太多错误的事。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1992",
+          "year": 1992
+        },
+        {
+          "id": "vi-cigar-butt",
+          "text": "If you buy a stock at a sufficiently low price, there will usually be some hiccup in the fortunes of the business that gives you a chance to unload at a decent profit, even though the long-term performance of the business may be terrible.",
+          "text_cn": "如果你以足够低的价格买入一只股票，通常企业命运中的某个小波折会让你有机会以不错的利润卖出，即使这家企业的长期表现可能很糟糕。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1989",
+          "year": 1989
+        },
+        {
+          "id": "vi-ten-year-test",
+          "text": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+          "text_cn": "如果你不愿意持有一只股票十年，那就连十分钟都不要考虑持有。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1996",
+          "year": 1996
+        },
+        {
+          "id": "vi-simple-not-easy",
+          "text": "Investing is simple, but not easy.",
+          "text_cn": "投资很简单，但并不容易。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        }
+      ]
+    },
+    "moat": {
+      "quotes": [
+        {
+          "id": "moat-castle",
+          "text": "In business, I look for economic castles protected by unbreachable moats.",
+          "text_cn": "在商业中，我寻找被不可逾越的护城河保护着的经济城堡。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1995",
+          "year": 1995
+        },
+        {
+          "id": "moat-wider",
+          "text": "The key to investing is not assessing how much an industry is going to affect society, or how much it will grow, but rather determining the competitive advantage of any given company and, above all, the durability of that advantage.",
+          "text_cn": "投资的关键不是评估一个行业会对社会产生多大影响，或者它会增长多少，而是判断任何一家公司的竞争优势，最重要的是这种优势的持久性。",
+          "author": "buffett",
+          "source": "Fortune Magazine 1999",
+          "year": 1999
+        },
+        {
+          "id": "moat-tolls",
+          "text": "The most important thing is trying to find a business with a wide and long-lasting moat around it, protecting a terrific economic castle with an honest lord in charge.",
+          "text_cn": "最重要的事情是找到一个被宽阔而持久的护城河所保护的经济城堡，并且由一位诚实的领主在掌管。",
+          "author": "buffett",
+          "source": "Speech at University of Florida 1998",
+          "year": 1998
+        },
+        {
+          "id": "moat-pricing-power",
+          "text": "The single most important decision in evaluating a business is pricing power. If you've got the power to raise prices without losing business to a competitor, you've got a very good business.",
+          "text_cn": "评估一家企业时，最重要的一个决定因素是定价权。如果你有能力在不失去客户的情况下提价，你就拥有一家非常好的企业。",
+          "author": "buffett",
+          "source": "Financial Crisis Inquiry Commission 2010",
+          "year": 2010
+        },
+        {
+          "id": "moat-brand",
+          "text": "Your premium brand had better be delivering something special, or it's not going to get the business.",
+          "text_cn": "你的高端品牌最好能提供一些特别的东西，否则就无法赢得生意。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2004",
+          "year": 2004
+        },
+        {
+          "id": "moat-sees-lesson",
+          "text": "What we learned from See's is that the brand is the moat. Consumers were willing to pay more for See's chocolates because of the trust and quality associated with the name.",
+          "text_cn": "我们从喜诗糖果学到的是，品牌就是护城河。消费者愿意为喜诗巧克力支付更高的价格，因为他们信任这个品牌所代表的品质。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2007",
+          "year": 2007
+        },
+        {
+          "id": "moat-widen",
+          "text": "What we're trying to do is find a business with a wide and widening moat around it.",
+          "text_cn": "我们试图寻找的是拥有宽阔的、且不断加宽的护城河的企业。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2000",
+          "year": 2000
+        },
+        {
+          "id": "moat-consumer-mind",
+          "text": "If you gave me $100 billion and said, 'Take away the soft drink leadership of Coca-Cola in the world,' I'd give it back to you and say it can't be done.",
+          "text_cn": "如果你给我1000亿美元，说'夺走可口可乐在全球软饮料市场的领导地位'，我会把钱还给你，说这不可能做到。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 1996",
+          "year": 1996
+        }
+      ]
+    },
+    "temperament": {
+      "quotes": [
+        {
+          "id": "temp-greedy-fearful",
+          "text": "Be fearful when others are greedy and greedy when others are fearful.",
+          "text_cn": "在别人贪婪时恐惧，在别人恐惧时贪婪。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1986",
+          "year": 1986
+        },
+        {
+          "id": "temp-tide-goes-out",
+          "text": "Only when the tide goes out do you discover who's been swimming naked.",
+          "text_cn": "只有当潮水退去时，你才会发现谁在裸泳。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2001",
+          "year": 2001
+        },
+        {
+          "id": "temp-rationality",
+          "text": "The most important quality for an investor is temperament, not intellect.",
+          "text_cn": "对投资者来说最重要的品质是性情，而非智力。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "temp-emotional-stability",
+          "text": "If you cannot control your emotions, you cannot control your money.",
+          "text_cn": "如果你无法控制自己的情绪，你就无法控制自己的金钱。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "temp-patience",
+          "text": "The stock market is designed to transfer money from the active to the patient.",
+          "text_cn": "股票市场的设计就是将钱从急躁的人手中转移到有耐心的人手中。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "temp-independent",
+          "text": "You're neither right nor wrong because the crowd disagrees with you. You're right because your data and reasoning are right.",
+          "text_cn": "你不会因为大众不同意你就错了，也不会因为他们同意你就对了。你正确是因为你的数据和推理正确。",
+          "author": "buffett",
+          "source": "The Intelligent Investor (Appendix) 1973",
+          "year": 1973
+        },
+        {
+          "id": "temp-mr-market",
+          "text": "The investor with a portfolio of sound stocks should expect their prices to fluctuate and should neither be concerned by sizable declines nor become excited by sizable advances.",
+          "text_cn": "拥有一组稳健股票组合的投资者，应该预期价格会波动，既不应对大幅下跌感到恐慌，也不应因大幅上涨而兴奋。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1987",
+          "year": 1987
+        },
+        {
+          "id": "temp-doing-nothing",
+          "text": "Calling someone who trades actively in the market an investor is like calling someone who repeatedly engages in one-night stands a romantic.",
+          "text_cn": "把频繁交易的人称为投资者，就像把频繁一夜情的人称为浪漫主义者一样。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "temp-inner-scorecard",
+          "text": "The big question about how people behave is whether they've got an inner scorecard or an outer scorecard. It helps if you can be satisfied with an inner scorecard.",
+          "text_cn": "关于人们行为方式的大问题是，他们用的是内在记分卡还是外在记分卡。如果你能满足于内在记分卡，那会很有帮助。",
+          "author": "buffett",
+          "source": "The Snowball (Alice Schroeder) 2008",
+          "year": 2008
+        },
+        {
+          "id": "temp-twenty-punches",
+          "text": "I could improve your ultimate financial welfare by giving you a ticket with only twenty slots in it so that you had twenty punches — representing all the investments that you got to make in a lifetime.",
+          "text_cn": "我可以通过给你一张只有20个孔的卡片来改善你的最终财务状况——代表你一生中能做的所有投资。",
+          "author": "buffett",
+          "source": "Speech at University of Florida 1998",
+          "year": 1998
+        }
+      ]
+    },
+    "management": {
+      "quotes": [
+        {
+          "id": "mgmt-integrity",
+          "text": "Somebody once said that in looking for people to hire, you look for three qualities: integrity, intelligence, and energy. And if you don't have the first, the other two will kill you.",
+          "text_cn": "有人说过，在招人时要看三个品质：正直、聪明和精力。如果没有第一个，后两个会害死你。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 1998",
+          "year": 1998
+        },
+        {
+          "id": "mgmt-reputation",
+          "text": "It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently.",
+          "text_cn": "建立声誉需要20年，毁掉它只需5分钟。如果你想到这一点，你做事的方式就会不同。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "mgmt-jockey-horse",
+          "text": "When a management with a reputation for brilliance tackles a business with a reputation for bad economics, it is the reputation of the business that remains intact.",
+          "text_cn": "当一个以才华著称的管理层接手一个经济效益糟糕的企业时，不变的是企业的坏名声。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1989",
+          "year": 1989
+        },
+        {
+          "id": "mgmt-ceo-painting",
+          "text": "I try to buy stock in businesses that are so wonderful that an idiot can run them. Because sooner or later, one will.",
+          "text_cn": "我尽量投资那些就算傻瓜来经营也能赚钱的企业，因为迟早有一天，真的会有个傻瓜来经营。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "mgmt-owner-oriented",
+          "text": "We like managers who are owner-oriented. We've found that the people who own their own businesses are different from those who don't.",
+          "text_cn": "我们喜欢以所有者心态经营的管理者。我们发现，拥有自己企业的人与不拥有的人是不同的。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1983",
+          "year": 1983
+        },
+        {
+          "id": "mgmt-delegation",
+          "text": "Hire well, manage little.",
+          "text_cn": "用好人，少管事。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "mgmt-cost-consciousness",
+          "text": "The heads of many companies are not combative about costs. But the really great managers are terror on costs.",
+          "text_cn": "许多公司的领导者对成本并不严格。但真正优秀的管理者在成本控制上是令人生畏的。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2003",
+          "year": 2003
+        },
+        {
+          "id": "mgmt-candor",
+          "text": "We will be candid in our reporting to you, emphasizing the pluses and minuses important in appraising business value.",
+          "text_cn": "我们将坦诚地向你们报告，强调在评估企业价值时重要的正面和负面因素。",
+          "author": "buffett",
+          "source": "Berkshire Owner's Manual 1996",
+          "year": 1996
+        }
+      ]
+    },
+    "risk": {
+      "quotes": [
+        {
+          "id": "risk-derivatives",
+          "text": "Derivatives are financial weapons of mass destruction.",
+          "text_cn": "衍生品是金融大规模杀伤性武器。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2002",
+          "year": 2002
+        },
+        {
+          "id": "risk-understand",
+          "text": "Risk comes from not knowing what you're doing.",
+          "text_cn": "风险来自于你不知道自己在做什么。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "risk-never-test-depth",
+          "text": "Never test the depth of a river with both feet.",
+          "text_cn": "永远不要同时用两只脚试探河水的深浅。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "risk-leverage",
+          "text": "When you combine ignorance and leverage, you get some pretty interesting results.",
+          "text_cn": "当你把无知与杠杆结合在一起时，你会得到一些非常有趣的结果。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "risk-noah-rule",
+          "text": "Predicting rain doesn't count. Building arks does.",
+          "text_cn": "预测下雨不算什么，建造方舟才算。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2001",
+          "year": 2001
+        },
+        {
+          "id": "risk-chain",
+          "text": "A chain is only as strong as its weakest link. In a financial system, the weakest link can bring down the whole chain.",
+          "text_cn": "链条的强度取决于最薄弱的环节。在金融系统中，最薄弱的环节可以拖垮整个链条。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2008",
+          "year": 2008
+        },
+        {
+          "id": "risk-zero",
+          "text": "If you give me a gun with a million chambers and there's a bullet in one chamber, and you said, 'Pull it once, and I'll give you a million dollars,' I would decline.",
+          "text_cn": "如果你给我一把有一百万个弹膛的枪，其中一个有子弹，然后说'扣一次扳机，我给你一百万'，我会拒绝。",
+          "author": "buffett",
+          "source": "Speech at University of Florida 1998",
+          "year": 1998
+        },
+        {
+          "id": "risk-permanent-loss",
+          "text": "The risk of permanent loss is the risk I worry about. Volatility is not risk to me.",
+          "text_cn": "永久性资本损失才是我担心的风险。波动对我来说不是风险。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2008",
           "year": 2008
         }
       ]
+    },
+    "long-term": {
+      "quotes": [
+        {
+          "id": "lt-holding-period",
+          "text": "Our favorite holding period is forever.",
+          "text_cn": "我们最喜欢的持有期限是永远。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1988",
+          "year": 1988
+        },
+        {
+          "id": "lt-someone-sitting",
+          "text": "Someone's sitting in the shade today because someone planted a tree a long time ago.",
+          "text_cn": "今天有人在树荫下乘凉，是因为很久以前有人种了一棵树。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "lt-compound-interest",
+          "text": "My wealth has come from a combination of living in America, some lucky genes, and compound interest.",
+          "text_cn": "我的财富来自于生活在美国、一些幸运的基因和复利的结合。",
+          "author": "buffett",
+          "source": "Giving Pledge Letter 2010",
+          "year": 2010
+        },
+        {
+          "id": "lt-time-friend",
+          "text": "Time is the friend of the wonderful business, the enemy of the mediocre.",
+          "text_cn": "时间是优秀企业的朋友，是平庸企业的敌人。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1989",
+          "year": 1989
+        },
+        {
+          "id": "lt-not-about-timing",
+          "text": "If you aren't thinking about owning a stock for ten years, don't even think about owning it for ten minutes.",
+          "text_cn": "如果你没有想过持有一只股票十年，那你连十分钟都不应该持有。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1996",
+          "year": 1996
+        },
+        {
+          "id": "lt-slow-getting-rich",
+          "text": "No one wants to get rich slow.",
+          "text_cn": "没有人想慢慢变富。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "lt-american-tailwind",
+          "text": "For 240 years it's been a terrible mistake to bet against America, and now is no time to start.",
+          "text_cn": "240年来，做空美国一直是一个可怕的错误，现在也不是开始的时候。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2020",
+          "year": 2020
+        },
+        {
+          "id": "lt-dont-lose",
+          "text": "The first rule of compounding: never interrupt it unnecessarily.",
+          "text_cn": "复利的第一法则：永远不要不必要地中断它。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        }
+      ]
+    },
+    "capital-allocation": {
+      "quotes": [
+        {
+          "id": "ca-one-dollar",
+          "text": "Every dollar of retained earnings should create at least one dollar of market value.",
+          "text_cn": "每一美元的留存收益都应该至少创造一美元的市场价值。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1984",
+          "year": 1984
+        },
+        {
+          "id": "ca-buyback",
+          "text": "When stock can be bought below a business's value it is probably the best use of cash.",
+          "text_cn": "当股票可以以低于企业价值的价格买入时，这可能是现金的最佳用途。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2011",
+          "year": 2011
+        },
+        {
+          "id": "ca-allocation-skill",
+          "text": "After ten years on the job, a CEO whose company annually retains earnings equal to 10% of net worth will have been responsible for the deployment of more than 60% of all the capital at work in the business.",
+          "text_cn": "在任十年后，一位每年将净资产10%留存的CEO，将负责配置企业中超过60%的运营资本。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1987",
+          "year": 1987
+        },
+        {
+          "id": "ca-float",
+          "text": "Float — money we hold but don't own — is a wonderful thing, if it comes at a low cost. In effect, it gives us the use of free money.",
+          "text_cn": "浮存金——我们持有但并不拥有的钱——是一件很美妙的事，如果它的成本足够低的话。实际上，它让我们可以免费使用这笔钱。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2004",
+          "year": 2004
+        },
+        {
+          "id": "ca-reinvest",
+          "text": "The best thing that happens to us is when a great company gets into temporary trouble. We want to buy them when they're on the operating table.",
+          "text_cn": "对我们来说最好的事情就是一家伟大的公司遇到暂时的困难。我们想在它们躺在手术台上的时候买入。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2003",
+          "year": 2003
+        },
+        {
+          "id": "ca-cash-reserves",
+          "text": "We will always maintain a lot of cash. We never want to count on the kindness of strangers.",
+          "text_cn": "我们将永远保持大量现金。我们永远不想依赖陌生人的善意。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2009",
+          "year": 2009
+        }
+      ]
+    },
+    "circle-of-competence": {
+      "quotes": [
+        {
+          "id": "coc-know-boundary",
+          "text": "What an investor needs is the ability to correctly evaluate selected businesses. Note that word 'selected': You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence.",
+          "text_cn": "投资者需要的是正确评估所选企业的能力。注意'所选'这个词：你不必成为每家公司甚至许多公司的专家。你只需要能够评估你能力圈内的企业。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1996",
+          "year": 1996
+        },
+        {
+          "id": "coc-too-hard",
+          "text": "I have a pile on my desk that I call the 'too hard' pile. Every now and then I'll look at something and I'll put it on the 'too hard' pile and go on to something else.",
+          "text_cn": "我桌上有一堆文件叫做'太难了'那堆。时不时地我会看一些东西，然后把它放进'太难了'那堆，接着看别的。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2006",
+          "year": 2006
+        },
+        {
+          "id": "coc-size-matters",
+          "text": "The size of your circle of competence is not very important; knowing its boundaries, however, is vital.",
+          "text_cn": "你的能力圈的大小并不重要；然而，了解它的边界至关重要。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1996",
+          "year": 1996
+        },
+        {
+          "id": "coc-technology",
+          "text": "I don't try to jump over seven-foot bars; I look around for one-foot bars that I can step over.",
+          "text_cn": "我不会试图跨越七英尺的栅栏；我会寻找可以跨过的一英尺栅栏。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1989",
+          "year": 1989
+        },
+        {
+          "id": "coc-understand",
+          "text": "Never invest in a business you cannot understand.",
+          "text_cn": "永远不要投资你看不懂的企业。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "coc-stick-to-what",
+          "text": "There is no called strike in investing. You can stand at the plate and the pitcher can throw the ball right down the middle, and if it's General Motors or something you don't understand, you can let it go by.",
+          "text_cn": "投资中没有被三振出局这回事。你可以站在击球区，投手把球投到正中间，如果那是通用汽车或什么你不了解的，你可以让它飞过去。",
+          "author": "buffett",
+          "source": "Speech at University of Florida 1998",
+          "year": 1998
+        }
+      ]
+    },
+    "market": {
+      "quotes": [
+        {
+          "id": "mkt-short-term-voting",
+          "text": "In the short run, the market is a voting machine, but in the long run, it is a weighing machine.",
+          "text_cn": "短期来看，市场是投票机；长期来看，市场是称重机。",
+          "author": "buffett",
+          "source": "Attributed to Graham, frequently cited by Buffett",
+          "year": null
+        },
+        {
+          "id": "mkt-buy-american",
+          "text": "Buy American. I Am.",
+          "text_cn": "买入美国。我正在这么做。",
+          "author": "buffett",
+          "source": "New York Times Op-Ed 2008",
+          "year": 2008
+        },
+        {
+          "id": "mkt-opportunity",
+          "text": "A market downturn doesn't bother us. It is an opportunity to increase our ownership of great companies with great management at good prices.",
+          "text_cn": "市场下跌不会困扰我们。这是以好价格增加我们在优秀管理层经营的伟大公司中持股的机会。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2004",
+          "year": 2004
+        },
+        {
+          "id": "mkt-prediction",
+          "text": "We have long felt that the only value of stock forecasters is to make fortune tellers look good.",
+          "text_cn": "我们一直认为，股票预测者的唯一价值就是让算命先生显得更靠谱。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1992",
+          "year": 1992
+        },
+        {
+          "id": "mkt-folly",
+          "text": "The most common cause of low prices is pessimism — sometimes pervasive, sometimes specific to a company or industry. We want to do business in such an environment, not because we like pessimism but because we like the prices it produces.",
+          "text_cn": "低价最常见的原因是悲观情绪——有时是弥漫性的，有时是针对某家公司或行业的。我们想在这样的环境中做生意，不是因为我们喜欢悲观，而是因为我们喜欢它产生的价格。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1990",
+          "year": 1990
+        },
+        {
+          "id": "mkt-bubble",
+          "text": "What the wise do in the beginning, fools do in the end.",
+          "text_cn": "智者在开始时做的事，愚者在最后才做。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2008",
+          "year": 2008
+        },
+        {
+          "id": "mkt-macro",
+          "text": "If the Federal Reserve chairman told me what his monetary policy was going to be, it wouldn't change one thing I do.",
+          "text_cn": "即使美联储主席告诉我他的货币政策将会是什么，也不会改变我做的任何事情。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "mkt-index-fund",
+          "text": "By periodically investing in an index fund, the know-nothing investor can actually out-perform most investment professionals.",
+          "text_cn": "通过定期投资指数基金，什么都不懂的投资者实际上可以跑赢大多数投资专业人士。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 1993",
+          "year": 1993
+        }
+      ]
+    },
+    "life-wisdom": {
+      "quotes": [
+        {
+          "id": "life-snowball",
+          "text": "Life is like a snowball. All you need is wet snow and a really long hill.",
+          "text_cn": "人生就像滚雪球。你需要的只是湿雪和一个很长的山坡。",
+          "author": "buffett",
+          "source": "The Snowball (Alice Schroeder) 2008",
+          "year": 2008
+        },
+        {
+          "id": "life-chains",
+          "text": "Chains of habit are too light to be felt until they are too heavy to be broken.",
+          "text_cn": "习惯的锁链轻到感觉不到，直到它们重到无法打破。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2007",
+          "year": 2007
+        },
+        {
+          "id": "life-integrity",
+          "text": "In looking for people to hire, look for three qualities: integrity, intelligence, and energy. And if they don't have the first, the other two will kill you.",
+          "text_cn": "招人时看三个品质：正直、聪明和精力充沛。如果没有第一个，后两个会害死你。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 1998",
+          "year": 1998
+        },
+        {
+          "id": "life-associations",
+          "text": "It's better to hang out with people better than you. Pick out associates whose behavior is better than yours and you'll drift in that direction.",
+          "text_cn": "与比你优秀的人交往。选择行为比你好的伙伴，你就会朝那个方向发展。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "life-one-body",
+          "text": "You only get one mind and one body. And it's got to last a lifetime. It's not hard to take care of it if you do it early on.",
+          "text_cn": "你只有一个头脑和一个身体，而且必须用一辈子。如果你早早开始照顾它们，这并不难。",
+          "author": "buffett",
+          "source": "Speech to University students",
+          "year": null
+        },
+        {
+          "id": "life-love-what-you-do",
+          "text": "There comes a time when you ought to start doing what you want. Take a job that you love. You will jump out of bed in the morning.",
+          "text_cn": "总有一天你应该开始做你想做的事。找一份你热爱的工作，你会在早上迫不及待地跳下床。",
+          "author": "buffett",
+          "source": "Speech at University of Florida 1998",
+          "year": 1998
+        },
+        {
+          "id": "life-report-card",
+          "text": "The difference between successful people and really successful people is that really successful people say no to almost everything.",
+          "text_cn": "成功人士和真正成功的人之间的区别在于，真正成功的人几乎对所有事情都说不。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "life-reputation",
+          "text": "It takes 20 years to build a reputation and five minutes to ruin it.",
+          "text_cn": "建立声誉需要20年，毁掉它只需5分钟。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "life-lucky",
+          "text": "I happen to have a talent for allocating capital. But my ability to use that talent is completely dependent on the society I was born into.",
+          "text_cn": "我恰好有分配资本的天赋。但我使用这种天赋的能力完全取决于我所出生的社会。",
+          "author": "buffett",
+          "source": "Giving Pledge Letter 2010",
+          "year": 2010
+        },
+        {
+          "id": "life-measure-success",
+          "text": "Basically, when you get to my age, you'll really measure your success in life by how many of the people you want to have love you actually do love you.",
+          "text_cn": "基本上，当你到了我这个年纪，你衡量人生成功的真正标准是：你希望爱你的人中，有多少人真的爱你。",
+          "author": "buffett",
+          "source": "Speech at University of Georgia 2001",
+          "year": 2001
+        }
+      ]
+    },
+    "reading": {
+      "quotes": [
+        {
+          "id": "read-500-pages",
+          "text": "Read 500 pages every day. That's how knowledge works. It builds up, like compound interest. All of you can do it, but I guarantee not many of you will do it.",
+          "text_cn": "每天阅读500页。知识就是这样运作的。它像复利一样积累。你们都能做到，但我保证没有多少人会去做。",
+          "author": "buffett",
+          "source": "Columbia Business School Q&A",
+          "year": null
+        },
+        {
+          "id": "read-intelligent-investor",
+          "text": "Chapters 8 and 20 of The Intelligent Investor have been the bedrock of my investing activities for more than 60 years.",
+          "text_cn": "《聪明的投资者》的第8章和第20章在过去60多年里一直是我投资活动的基石。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2013",
+          "year": 2013
+        },
+        {
+          "id": "read-annual-reports",
+          "text": "I insist on a lot of time being spent, almost every day, to just sit and think. I read and think. So I do more reading and thinking, and make less impulse decisions than most people in business.",
+          "text_cn": "我坚持花大量时间，几乎每天，只是坐着思考。我阅读和思考。所以我比商界大多数人做更多阅读和思考，做更少的冲动决策。",
+          "author": "buffett",
+          "source": "CNBC Interview 2016",
+          "year": 2016
+        },
+        {
+          "id": "read-best-investment",
+          "text": "The best investment you can make is in yourself. The more you learn, the more you'll earn.",
+          "text_cn": "你能做的最好的投资就是投资自己。你学得越多，赚得就越多。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2007",
+          "year": 2007
+        },
+        {
+          "id": "read-go-to-bed",
+          "text": "Go to bed a little smarter each day.",
+          "text_cn": "每天睡觉前比醒来时聪明一点。",
+          "author": "buffett",
+          "source": "Widely attributed (often attributed to Munger)",
+          "year": null
+        }
+      ]
+    },
+    "simplicity": {
+      "quotes": [
+        {
+          "id": "simple-unnecessary",
+          "text": "There seems to be some perverse human characteristic that likes to make easy things difficult.",
+          "text_cn": "人类似乎有一种扭曲的特性，喜欢把简单的事情变得复杂。",
+          "author": "buffett",
+          "source": "Berkshire Annual Meeting 2002",
+          "year": 2002
+        },
+        {
+          "id": "simple-one-page",
+          "text": "You should be able to explain why you bought a stock in a paragraph. If you can't do that, don't buy it.",
+          "text_cn": "你应该能在一段话里解释为什么买了一只股票。如果做不到，就不要买。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "simple-diversification",
+          "text": "Diversification is protection against ignorance. It makes little sense if you know what you are doing.",
+          "text_cn": "分散投资是对无知的保护。如果你知道自己在做什么，分散投资就没什么意义。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "simple-moats",
+          "text": "I want a business so good that even a fool could make money with it. Because eventually, a fool will run it.",
+          "text_cn": "我想要一门好到即使傻瓜也能赚钱的生意。因为最终，它会被傻瓜经营。",
+          "author": "buffett",
+          "source": "Widely attributed",
+          "year": null
+        },
+        {
+          "id": "simple-clear-thinking",
+          "text": "Clear reporting by management is a sign of clear thinking. If you can't describe what you are doing as a process, you don't know what you're doing.",
+          "text_cn": "管理层的清晰报告是清晰思维的标志。如果你不能把你正在做的事情描述为一个过程，那你就不知道自己在做什么。",
+          "author": "buffett",
+          "source": "Berkshire Annual Letter 2003",
+          "year": 2003
+        }
+      ]
     }
-  },
-  "_template": {
-    "id": "unique quote id",
-    "text": "original English quote",
-    "text_cn": "Chinese translation",
-    "author": "buffett|munger",
-    "source": "specific source reference",
-    "year": "year of the quote"
   }
 }

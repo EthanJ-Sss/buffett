@@ -1,0 +1,81 @@
+{
+  "sources": {
+    "annual_letters": {
+      "1983": ["mgmt-owner-oriented"],
+      "1984": ["ca-one-dollar"],
+      "1986": ["temp-greedy-fearful"],
+      "1987": ["vi-buy-business", "ca-allocation-skill", "temp-mr-market"],
+      "1988": ["lt-holding-period"],
+      "1989": ["vi-wonderful-fair", "vi-cigar-butt", "mgmt-jockey-horse", "lt-time-friend", "coc-technology"],
+      "1990": ["mkt-folly"],
+      "1992": ["vi-business-school", "mkt-prediction"],
+      "1993": ["mkt-index-fund"],
+      "1995": ["moat-castle"],
+      "1996": ["vi-intrinsic-value", "vi-ten-year-test", "mgmt-candor", "coc-know-boundary", "coc-size-matters", "moat-consumer-mind", "lt-not-about-timing"],
+      "1997": ["vi-waiting-for-pitch"],
+      "2001": ["temp-tide-goes-out", "risk-noah-rule"],
+      "2002": ["risk-derivatives"],
+      "2003": ["mgmt-cost-consciousness", "simple-clear-thinking"],
+      "2004": ["ca-float"],
+      "2008": ["vi-price-value", "risk-chain", "mkt-bubble", "temp-inner-scorecard"],
+      "2009": ["ca-cash-reserves"],
+      "2011": ["ca-buyback"],
+      "2013": ["read-intelligent-investor"],
+      "2020": ["lt-american-tailwind"]
+    },
+    "owner_manual": {
+      "1996": ["vi-intrinsic-value", "mgmt-candor"]
+    },
+    "speeches": {
+      "florida-1998": [
+        "vi-margin-of-safety",
+        "moat-tolls",
+        "temp-twenty-punches",
+        "risk-zero",
+        "coc-stick-to-what",
+        "life-love-what-you-do"
+      ],
+      "georgia-2001": ["life-measure-success"],
+      "columbia-bschool": ["read-500-pages"]
+    },
+    "annual_meetings": {
+      "1995": ["vi-owner-mentality"],
+      "1996": ["moat-consumer-mind"],
+      "1998": ["mgmt-integrity", "life-integrity"],
+      "2000": ["moat-widen"],
+      "2002": ["simple-unnecessary"],
+      "2003": ["mgmt-cost-consciousness", "ca-reinvest"],
+      "2004": ["moat-brand", "mkt-opportunity"],
+      "2006": ["coc-too-hard"],
+      "2007": ["moat-sees-lesson", "life-chains", "read-best-investment"],
+      "2008": ["risk-permanent-loss"]
+    },
+    "media": {
+      "nyt-2008": ["mkt-buy-american"],
+      "fortune-1999": ["moat-wider"],
+      "cnbc-2016": ["read-annual-reports"],
+      "barrons-1999": []
+    },
+    "books": {
+      "snowball-2008": ["life-snowball", "temp-inner-scorecard"],
+      "intelligent-investor-appendix": ["temp-independent"]
+    },
+    "other": {
+      "giving-pledge-2010": ["lt-compound-interest", "life-lucky"],
+      "fcic-2010": ["moat-pricing-power"]
+    }
+  },
+  "_index": {
+    "description": "Cross-reference index mapping quote IDs to their source categories",
+    "total_quotes": 94,
+    "source_categories": [
+      "annual_letters",
+      "owner_manual",
+      "speeches",
+      "annual_meetings",
+      "media",
+      "books",
+      "other"
+    ]
+  }
+}

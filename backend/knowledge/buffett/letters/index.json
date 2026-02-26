@@ -1,18 +1,450 @@
 {
+  "metadata": {
+    "description": "伯克希尔·哈撒韦致股东信完整索引 (1965-2024)",
+    "total_letters": 60,
+    "key_years_count": 20,
+    "last_updated": "2026-02-26"
+  },
   "letters": [
     {
       "year": 1965,
       "decade": "1960s",
       "file": "1960s/1965.md",
-      "key_themes": ["partnership-letters", "value-investing-origins"],
-      "key_quotes": []
+      "key_themes": ["收购伯克希尔", "纺织业困境", "保险业务萌芽", "价值投资初期实践", "从合伙企业到公司治理"],
+      "key_quotes": ["We began the year with net worth of $22,139,643."],
+      "major_investments": ["取得伯克希尔·哈撒韦控制权", "National Indemnity保险公司考察"],
+      "market_context": "美国经济战后扩张期，道琼斯指数在1000点附近震荡，纺织业面临海外低成本竞争",
+      "significance": "伯克希尔历史起点。巴菲特从合伙企业转向控股公司模式，虽然后来他承认买入伯克希尔纺织厂是最大的错误之一，但这个错误的载体最终成为有史以来最伟大的投资公司。"
+    },
+    {
+      "year": 1966,
+      "decade": "1960s",
+      "file": "1960s/1966.md",
+      "key_themes": ["纺织业运营", "资本配置初探"]
+    },
+    {
+      "year": 1967,
+      "decade": "1960s",
+      "file": "1960s/1967.md",
+      "key_themes": ["收购National Indemnity", "进入保险业", "多元化经营起步"]
+    },
+    {
+      "year": 1968,
+      "decade": "1960s",
+      "file": "1960s/1968.md",
+      "key_themes": ["保险业务扩张", "纺织业继续承压"]
+    },
+    {
+      "year": 1969,
+      "decade": "1960s",
+      "file": "1960s/1969.md",
+      "key_themes": ["解散合伙企业", "市场过热警告", "集中精力管理伯克希尔"]
+    },
+    {
+      "year": 1970,
+      "decade": "1970s",
+      "file": "1970s/1970.md",
+      "key_themes": ["保险承保纪律", "纺织业微利", "投资组合管理"]
+    },
+    {
+      "year": 1971,
+      "decade": "1970s",
+      "file": "1970s/1971.md",
+      "key_themes": ["保险业务增长", "蓝筹印花公司"]
+    },
+    {
+      "year": 1972,
+      "decade": "1970s",
+      "file": "1970s/1972.md",
+      "key_themes": ["收购喜诗糖果", "品牌溢价认知", "从烟蒂股到优质企业转折"]
+    },
+    {
+      "year": 1973,
+      "decade": "1970s",
+      "file": "1970s/1973.md",
+      "key_themes": ["买入华盛顿邮报", "熊市逆向投资", "安全边际的极致运用"]
+    },
+    {
+      "year": 1974,
+      "decade": "1970s",
+      "file": "1970s/1974.md",
+      "key_themes": ["熊市底部", "保险浮存金运用", "逆向投资"]
+    },
+    {
+      "year": 1975,
+      "decade": "1970s",
+      "file": "1970s/1975.md",
+      "key_themes": ["保险业务繁荣", "纺织业持续挣扎", "投资组合增值"]
+    },
+    {
+      "year": 1976,
+      "decade": "1970s",
+      "file": "1970s/1976.md",
+      "key_themes": ["GEICO濒临破产时大举买入", "保险行业周期", "逆向投资经典"]
+    },
+    {
+      "year": 1977,
+      "decade": "1970s",
+      "file": "1970s/1977.md",
+      "key_themes": ["首封公开致股东信", "坦诚沟通风格确立", "纺织业与保险业对比", "经营者视角的投资", "ROE重要性"],
+      "key_quotes": ["Most companies define 'ichrecord years' as a new high in earnings per share. Since businesses customarily add from year to year to their equity base, we find nothing particularly noteworthy in a management performance combining, say, a 10% increase in equity capital and a 5% increase in earnings per share.", "We select our marketable equity securities in much the same way we would evaluate a business for acquisition in its entirety."],
+      "major_investments": ["增持GEICO", "Buffalo Evening News收购"],
+      "market_context": "1970年代滞胀时期，通胀高企，股市低迷，道琼斯在800-1000点区间波动",
+      "significance": "确立了伯克希尔致股东信的经典风格——坦诚、幽默、教育性。这是巴菲特首次以年报形式系统阐述投资理念，开创了以ROE而非EPS衡量管理层能力的先河。"
+    },
+    {
+      "year": 1978,
+      "decade": "1970s",
+      "file": "1970s/1978.md",
+      "key_themes": ["保险浮存金价值", "多元化经营深化", "长期持有理念"]
+    },
+    {
+      "year": 1979,
+      "decade": "1970s",
+      "file": "1970s/1979.md",
+      "key_themes": ["通货膨胀对投资的侵蚀", "股权债券概念", "通胀环境下的企业筛选", "高ROE企业的优势", "储蓄者的隐形税"],
+      "key_quotes": ["The arithmetic makes it plain that inflation is a far more devastating tax than anything that has been enacted by our legislatures.", "Bonds are not the only form of investment that is denominated in dollars. Common stocks, while varying in quality, are also denominated in dollars."],
+      "major_investments": ["继续增持优质保险业务"],
+      "market_context": "美国深陷滞胀泥潭，通胀率突破13%，保罗·沃尔克出任美联储主席开始激进加息",
+      "significance": "巴菲特对通胀最深刻的系统性思考。提出的'股权债券'概念至今仍是理解通胀对股票投资影响的最佳框架。对当前高通胀环境下的投资者仍有重要参考价值。"
+    },
+    {
+      "year": 1980,
+      "decade": "1980s",
+      "file": "1980s/1980.md",
+      "key_themes": ["保险承保周期", "高利率环境投资", "伯克希尔经营理念"]
+    },
+    {
+      "year": 1981,
+      "decade": "1980s",
+      "file": "1980s/1981.md",
+      "key_themes": ["收购标准首次系统阐述", "内在价值讨论", "企业所有权思维"]
+    },
+    {
+      "year": 1982,
+      "decade": "1980s",
+      "file": "1980s/1982.md",
+      "key_themes": ["经济商誉vs会计商誉", "无形资产价值", "品牌的经济价值", "喜诗糖果案例分析", "会计准则局限性"],
+      "key_quotes": ["Businesses logically are worth far more than net tangible assets when they can be expected to produce earnings on such assets considerably in excess of market rates of return.", "Economic Goodwill does not require a premium purchase price. It arises from the ability to earn above-average returns on the tangible assets employed in a business."],
+      "major_investments": ["喜诗糖果持续增长验证", "保险业务扩张"],
+      "market_context": "美国利率见顶，道琼斯指数在800点低位徘徊，即将迎来长达18年的大牛市",
+      "significance": "提出了'经济商誉'与'会计商誉'的经典区分。这封信是理解巴菲特估值方法论的基石——他第一次系统解释了为什么无形资产（品牌、客户忠诚度）比有形资产更有价值。"
+    },
+    {
+      "year": 1983,
+      "decade": "1980s",
+      "file": "1980s/1983.md",
+      "key_themes": ["收购Nebraska Furniture Mart", "企业家精神", "握手交易"]
+    },
+    {
+      "year": 1984,
+      "decade": "1980s",
+      "file": "1980s/1984.md",
+      "key_themes": ["保险业务核心哲学", "浮存金的本质", "承保纪律", "保险定价原则", "长尾风险管理"],
+      "key_quotes": ["The insurance industry is cursed with a set of dismal economic characteristics that make for a poor long-term outlook: hundreds of competitors, ease of entry, and a product that cannot be differentiated in any meaningful way.", "Our goal is to generate a growing stream of 'free' money via float, to be used to buy businesses."],
+      "major_investments": ["保险业务体系完善", "发表《格雷厄姆与多德村的超级投资者们》"],
+      "market_context": "里根经济复苏，牛市启动，标普500从1982年低点强劲反弹",
+      "significance": "系统阐述保险业务哲学，解释了保险浮存金如何成为伯克希尔的核心竞争优势。同年巴菲特在哥伦比亚大学发表了著名的'超级投资者'演讲，有力回击了有效市场假说。"
+    },
+    {
+      "year": 1985,
+      "decade": "1980s",
+      "file": "1980s/1985.md",
+      "key_themes": ["关闭伯克希尔纺织厂", "沉没成本教训", "烂生意不值得坚持"]
+    },
+    {
+      "year": 1986,
+      "decade": "1980s",
+      "file": "1980s/1986.md",
+      "key_themes": ["股东盈余概念首次提出", "现金流vs会计利润", "内在价值估算方法", "折旧与资本开支的区别", "自由现金流框架"],
+      "key_quotes": ["Owner earnings represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges less (c) the average annual amount of capitalized expenditures for plant and equipment, etc., that the business requires to fully maintain its long-term competitive position and its unit volume.", "If we think the expectancy is not so favorable, we will try to put the money to work in other investments."],
+      "major_investments": ["Scott Fetzer收购", "增持Capital Cities/ABC"],
+      "market_context": "牛市持续推进，并购浪潮兴起，杠杆收购盛行",
+      "significance": "提出'股东盈余'概念——这是巴菲特对传统会计利润的重大修正，也是理解他估值方法的关键。这一概念后来深刻影响了整个投资行业对企业现金流的分析方式。"
+    },
+    {
+      "year": 1987,
+      "decade": "1980s",
+      "file": "1980s/1987.md",
+      "key_themes": ["资本配置是CEO核心职责", "惯性驱使的危害", "管理层评估框架", "保险业务承保纪律", "10月股灾的冷静"],
+      "key_quotes": ["The heads of many companies are not combersment capital allocators. Their inadequacy is not surprising. Most bosses rise to the top because they have excelled in an area such as marketing, production, engineering, administration or, sometimes, institutional politics.", "Resistance to the institutional imperative is one of the most important things we look for in a manager.", "After ten years on the job, a CEO whose company annually retains earnings equal to 10% of net worth will have been responsible for the deployment of more than 60% of all capital at work in the business."],
+      "major_investments": ["投资所罗门兄弟$700M优先股", "10月股灾中保持冷静"],
+      "market_context": "1987年10月19日'黑色星期一'，道琼斯单日暴跌22.6%，为有史以来最大单日跌幅",
+      "significance": "双重经典：首先系统提出CEO最重要职责是资本配置的观点，并创造性地定义了'惯性驱使'(Institutional Imperative)概念；同时在黑色星期一后展现了极致的逆向思维和冷静。"
+    },
+    {
+      "year": 1988,
+      "decade": "1980s",
+      "file": "1980s/1988.md",
+      "key_themes": ["买入可口可乐", "品牌护城河", "消费者垄断", "长期持有的信念", "永续经营企业"],
+      "key_quotes": ["When we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever.", "Time is the friend of the wonderful company, the enemy of the mediocre.", "In a world where investors are constantly trying to find the next big thing, we look for businesses that we can understand, with favorable long-term economics, run by able and trustworthy managers, and available at a sensible price."],
+      "major_investments": ["买入可口可乐$1.02B", "增持Capital Cities/ABC"],
+      "market_context": "黑色星期一后市场恢复，经济持续扩张，消费品行业稳健增长",
+      "significance": "可口可乐投资是巴菲特投资生涯中最标志性的案例之一。这封信完美阐释了从格雷厄姆式'买便宜货'到芒格式'以合理价格买优秀企业'的哲学转变。'最喜欢的持有期限是永远'成为投资史上最著名的格言之一。"
+    },
+    {
+      "year": 1989,
+      "decade": "1980s",
+      "file": "1980s/1989.md",
+      "key_themes": ["护城河概念系统化", "经济城堡比喻", "竞争优势持久性", "管理层三大标准", "投资吉列"],
+      "key_quotes": ["I look for economic castles protected by unbreachable moats.", "A truly great business must have an enduring 'moat' that protects excellent returns on invested capital.", "The three most important things I look for in a manager are integrity, intelligence, and energy. And if they don't have the first, the other two will kill you."],
+      "major_investments": ["投资吉列$600M优先股", "US Airways$358M优先股"],
+      "market_context": "80年代牛市尾声，杠杆收购热潮达到顶峰，日本泡沫经济膨胀",
+      "significance": "护城河理论的里程碑。巴菲特首次用'经济城堡与护城河'的比喻系统化阐述竞争优势理论，这一概念成为整个投资行业分析企业的核心框架。同时明确了评估管理层的三大标准。"
+    },
+    {
+      "year": 1990,
+      "decade": "1990s",
+      "file": "1990s/1990.md",
+      "key_themes": ["买入富国银行", "银行业危机中的机会", "逆向投资银行股"]
+    },
+    {
+      "year": 1991,
+      "decade": "1990s",
+      "file": "1990s/1991.md",
+      "key_themes": ["所罗门兄弟丑闻", "公司声誉的重要性", "危机管理"]
+    },
+    {
+      "year": 1992,
+      "decade": "1990s",
+      "file": "1990s/1992.md",
+      "key_themes": ["内在价值的定义与计算", "折现现金流模型", "确定性的价值", "成长性与价值投资统一", "伊索寓言与投资"],
+      "key_quotes": ["Intrinsic value can be defined simply: It is the discounted value of the cash that can be taken out of a business during its remaining life.", "Growth is always a component in the calculation of value, constituting a variable whose importance can range from negligible to enormous and whose impact can be negative as well as positive.", "In our opinion, the two approaches are joined at the hip: Growth is always a component in the calculation of value."],
+      "major_investments": ["增持可口可乐", "增持吉列", "General Dynamics"],
+      "market_context": "海湾战争后经济复苏，利率持续下行，美股开启新一轮牛市",
+      "significance": "巴菲特对内在价值给出了最权威的定义——'企业在其剩余生命中可以取出的现金的折现值'。同时统一了'价值投资'与'成长投资'的概念，指出成长始终是价值计算的一个变量。"
+    },
+    {
+      "year": 1993,
+      "decade": "1990s",
+      "file": "1990s/1993.md",
+      "key_themes": ["市场先生寓言重述", "格雷厄姆智慧传承", "市场波动是朋友而非敌人", "投资者心理陷阱", "长期持有的力量"],
+      "key_quotes": ["Ben Graham taught me that 'Price is what you pay; value is what you get.' Whether we're talking about socks or stocks, I like buying quality merchandise when it is marked down.", "The market is there to serve you, not to instruct you.", "An investor should act as though he had a lifetime decision card with just twenty punches on it."],
+      "major_investments": ["Dexter Shoe收购（后被证明为失败案例）"],
+      "market_context": "克林顿时代经济繁荣开端，技术革命加速，股市稳步上行",
+      "significance": "巴菲特以最优美的语言重新阐述了格雷厄姆的'市场先生'寓言，赋予其新的时代内涵。'无论是袜子还是股票，我都喜欢在打折时买入优质商品'成为广为流传的经典表述。"
+    },
+    {
+      "year": 1994,
+      "decade": "1990s",
+      "file": "1990s/1994.md",
+      "key_themes": ["首次年度股东大会Q&A", "伯克希尔文化", "收购标准"]
+    },
+    {
+      "year": 1995,
+      "decade": "1990s",
+      "file": "1990s/1995.md",
+      "key_themes": ["能力圈理论系统阐述", "知道自己不知道什么", "避免科技股", "坚守能力圈边界", "诚实面对局限性"],
+      "key_quotes": ["What counts for most people in investing is not how much they know, but rather how realistically they define what they don't know.", "You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital.", "Risk comes from not knowing what you are doing."],
+      "major_investments": ["全资收购GEICO进程", "增持美国运通"],
+      "market_context": "互联网时代来临，Netscape上市引爆科技股热潮，传统价值投资者开始受到质疑",
+      "significance": "能力圈理论的经典阐述。在科技股狂潮初起时，巴菲特不是简单拒绝科技股，而是系统阐释了为什么投资者应该专注于自己理解的领域。这一理念帮助他避开了后来的互联网泡沫破裂。"
+    },
+    {
+      "year": 1996,
+      "decade": "1990s",
+      "file": "1990s/1996.md",
+      "key_themes": ["股票回购原则", "回购与内在价值的关系", "全资收购GEICO", "B股发行", "管理层诚信"],
+      "key_quotes": ["There is only one combination of facts that makes it advisable for a company to repurchase its shares: First, the company has available funds — cash plus sensible borrowing capacity — beyond the near-term needs of the business. Second, its stock is selling below intrinsic value, conservatively calculated.", "When companies with outstanding businesses and comfortable financial positions find their shares selling far below intrinsic value in the marketplace, no alternative action can benefit shareholders as surely as repurchases."],
+      "major_investments": ["全资收购GEICO完成", "发行B类股票"],
+      "market_context": "牛市加速，标普500年度涨幅超20%，市场估值逐渐偏高",
+      "significance": "关于股票回购最经典的论述。巴菲特设定了严格的回购标准——只有在股价低于内在价值时回购才有意义。同年完成GEICO全资收购，保险帝国奠基完成。"
+    },
+    {
+      "year": 1997,
+      "decade": "1990s",
+      "file": "1990s/1997.md",
+      "key_themes": ["收购标准更新", "保险超级猫险业务", "Ajit Jain的贡献"]
+    },
+    {
+      "year": 1998,
+      "decade": "1990s",
+      "file": "1990s/1998.md",
+      "key_themes": ["收购General Re", "长期资本管理公司(LTCM)崩溃", "杠杆的危险"]
+    },
+    {
+      "year": 1999,
+      "decade": "1990s",
+      "file": "1990s/1999.md",
+      "key_themes": ["互联网泡沫中的冷静", "市场先生为你服务", "短期业绩vs长期价值", "被批评为过时", "投机vs投资"],
+      "key_quotes": ["The line separating investment and speculation, which is never bright and clear, becomes blurred still further when most market participants have recently enjoyed triumphs.", "The fact that people are full of greed, fear, or folly is predictable. The sequence is not predictable.", "Investors making purchases in an overheated market need to recognize that it may often take an extended period for the value of even an outstanding company to catch up with the price they paid."],
+      "major_investments": ["未追逐科技股热潮", "继续持有传统优质企业"],
+      "market_context": "互联网泡沫达到疯狂顶峰，纳斯达克飙升86%，巴菲特被广泛嘲笑为'过时的老古董'",
+      "significance": "巴菲特被市场嘲笑最严重的一年——伯克希尔股价下跌19.9%而标普500上涨21%。但他在信中冷静分析了投机与投资的区别，警告泡沫必将破裂。历史证明他完全正确。"
+    },
+    {
+      "year": 2000,
+      "decade": "2000s",
+      "file": "2000s/2000.md",
+      "key_themes": ["互联网泡沫开始破裂", "伯克希尔价值回归", "保险业务强劲"]
+    },
+    {
+      "year": 2001,
+      "decade": "2000s",
+      "file": "2000s/2001.md",
+      "key_themes": ["911事件与保险损失", "衍生品风险初论", "巨灾保险定价", "恐怖主义风险评估", "现金储备的价值"],
+      "key_quotes": ["We were hit hard by September 11th. Our insurance losses from the attack totaled about $2.275 billion.", "Derivatives are financial weapons of mass destruction, carrying dangers that, while now latent, are potentially lethal.", "We will always maintain a cash position — this is not an option but a necessity."],
+      "major_investments": ["911后的保险业务重新定价", "增加现金储备"],
+      "market_context": "互联网泡沫崩溃，911恐怖袭击重创市场信心，安然丑闻爆发",
+      "significance": "首次警告衍生品风险（完整论述在2002年信中），提出了恐怖主义风险的保险定价框架。在市场恐慌中强调现金储备的战略价值。"
+    },
+    {
+      "year": 2002,
+      "decade": "2000s",
+      "file": "2000s/2002.md",
+      "key_themes": ["金融大规模杀伤性武器", "衍生品系统性风险", "公司治理失败", "会计造假泛滥", "CEO薪酬问题"],
+      "key_quotes": ["Derivatives are financial weapons of mass destruction.", "In my view, derivatives are financial weapons of mass destruction, carrying dangers that, while now latent, are potentially lethal.", "Charlie and I believe that a CEO who misleads often in other ways as well. 'Once a thief, always a thief.'", "You only find out who is swimming naked when the tide goes out."],
+      "major_investments": ["外汇交易（做空美元）", "选择性投资垃圾债"],
+      "market_context": "熊市继续，安然、世通等公司丑闻连环爆发，投资者信心跌入谷底",
+      "significance": "'金融大规模杀伤性武器'这一著名论断在此信中完整阐述。6年后的2008金融危机完全印证了这一预言。'退潮时才知道谁在裸泳'也成为金融界最著名的比喻之一。"
+    },
+    {
+      "year": 2003,
+      "decade": "2000s",
+      "file": "2000s/2003.md",
+      "key_themes": ["公司治理改革", "董事会独立性", "外汇头寸策略"]
+    },
+    {
+      "year": 2004,
+      "decade": "2000s",
+      "file": "2000s/2004.md",
+      "key_themes": ["贸易逆差警告", "美元贬值风险", "保险业务强劲"]
+    },
+    {
+      "year": 2005,
+      "decade": "2000s",
+      "file": "2000s/2005.md",
+      "key_themes": ["浮存金详解", "卡特里娜飓风保险损失", "伯克希尔收购标准"]
+    },
+    {
+      "year": 2006,
+      "decade": "2000s",
+      "file": "2000s/2006.md",
+      "key_themes": ["宣布捐赠99%财富", "继任者规划", "保险市场软化周期"]
+    },
+    {
+      "year": 2007,
+      "decade": "2000s",
+      "file": "2000s/2007.md",
+      "key_themes": ["次贷危机初现", "卖出中国石油", "投资以色列Iscar"]
+    },
+    {
+      "year": 2008,
+      "decade": "2000s",
+      "file": "2000s/2008.md",
+      "key_themes": ["全球金融危机", "逆向投资行动", "别人恐惧我贪婪", "投资高盛和GE", "美国长期前景看好"],
+      "key_quotes": ["Be fearful when others are greedy, and greedy when others are fearful.", "In the 20th century, the United States endured two world wars and other traumatic and expensive military conflicts; the Depression; a dozen or so recessions and financial panics; oil shocks; a flu epidemic; and the resignation of a disgraced president. Yet the Dow rose from 66 to 11,497.", "A simple rule dictates my buying: Be fearful when others are greedy, and greedy when others are fearful.", "Buy American. I Am."],
+      "major_investments": ["投资高盛$5B优先股", "投资GE$3B优先股", "投资Wrigley/Mars交易", "大量买入美股"],
+      "market_context": "全球金融危机，雷曼兄弟倒闭，标普500暴跌37%，金融体系濒临崩溃",
+      "significance": "巴菲特投资生涯中最伟大的逆向投资时刻。在全球恐慌中发表'Buy American. I Am.'文章，并以极为有利的条件投资高盛和GE。'别人恐惧我贪婪'从理念变成了行动。"
+    },
+    {
+      "year": 2009,
+      "decade": "2000s",
+      "file": "2000s/2009.md",
+      "key_themes": ["$44B收购BNSF铁路", "对美国经济的全押", "重资产商业模式"]
+    },
+    {
+      "year": 2010,
+      "decade": "2010s",
+      "file": "2010s/2010.md",
+      "key_themes": ["BNSF整合", "收购Lubrizol", "接班人规划进展"]
+    },
+    {
+      "year": 2011,
+      "decade": "2010s",
+      "file": "2010s/2011.md",
+      "key_themes": ["投资IBM", "回购伯克希尔股票", "对美国前景的信心"]
+    },
+    {
+      "year": 2012,
+      "decade": "2010s",
+      "file": "2010s/2012.md",
+      "key_themes": ["收购Heinz（与3G Capital合作）", "报纸收购", "保险浮存金增长"]
+    },
+    {
+      "year": 2013,
+      "decade": "2010s",
+      "file": "2010s/2013.md",
+      "key_themes": ["给妻子的遗嘱投资建议", "指数基金推荐", "长期投资简化哲学", "不预测市场", "伯克希尔50周年展望"],
+      "key_quotes": ["My advice to the trustee could not be more simple: Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund. (I suggest Vanguard's.)", "The goal of the non-professional should not be to pick winners — neither he nor his 'helpers' can do that — but should rather be to own a cross-section of businesses that in aggregate are bound to do well.", "Forming macro opinions or listening to the macro or market predictions of others is a waste of time.", "Over the long term, the stock market news will be good. In the 20th century, the United States endured two world wars..."],
+      "major_investments": ["NV Energy收购", "增持富国银行"],
+      "market_context": "美联储量化宽松持续，标普500大涨30%+，经济稳步复苏",
+      "significance": "巴菲特对普通投资者最重要的一封信。'把90%的钱放在低成本标普500指数基金中'——世界上最成功的主动投资者推荐被动投资，这一建议因其真诚和反直觉而影响深远。"
+    },
+    {
+      "year": 2014,
+      "decade": "2010s",
+      "file": "2010s/2014.md",
+      "key_themes": ["伯克希尔50周年特别版", "未来50年展望", "接班人计划"]
+    },
+    {
+      "year": 2015,
+      "decade": "2010s",
+      "file": "2010s/2015.md",
+      "key_themes": ["收购Precision Castparts", "伯克希尔最大收购", "制造业投资"]
+    },
+    {
+      "year": 2016,
+      "decade": "2010s",
+      "file": "2010s/2016.md",
+      "key_themes": ["开始买入苹果股票", "对美国制度优势的信念", "承认IBM投资失误"]
+    },
+    {
+      "year": 2017,
+      "decade": "2010s",
+      "file": "2010s/2017.md",
+      "key_themes": ["税改影响", "大幅增持苹果", "赢得与对冲基金的十年赌注"]
+    },
+    {
+      "year": 2018,
+      "decade": "2010s",
+      "file": "2010s/2018.md",
+      "key_themes": ["关注留存收益", "会计准则变化影响", "现金储备策略"]
+    },
+    {
+      "year": 2019,
+      "decade": "2010s",
+      "file": "2010s/2019.md",
+      "key_themes": ["伯克希尔收购标准最新版", "留存收益的力量", "保险浮存金规模", "永不做空美国", "企业内在价值评估更新"],
+      "key_quotes": ["Never bet against America.", "American tailwinds are what have made all the difference, and they will continue to do so.", "Berkshire's collection of managers is unusual in several important ways. As one example, a number of our CEOs are independently wealthy. They work because they love what they do, not because they need the money.", "I will never risk getting caught short of cash.", "Berkshire is now a sprawling conglomerate, constantly trying to expand its collection of businesses."],
+      "major_investments": ["苹果成为最大持仓", "大量回购伯克希尔股票", "收购Pilot Flying J部分股权"],
+      "market_context": "中美贸易摩擦，标普500年涨幅29%，低利率环境下资产价格普涨",
+      "significance": "收购标准的最新完整版本，也是对伯克希尔商业模式最清晰的自我总结。'永不做空美国'的信念在不确定性中给投资者注入信心。"
+    },
+    {
+      "year": 2020,
+      "decade": "2020s",
+      "file": "2020s/2020.md",
+      "key_themes": ["新冠疫情冲击", "卖出航空股", "承认航空股投资错误", "投资日本商社"]
+    },
+    {
+      "year": 2021,
+      "decade": "2020s",
+      "file": "2020s/2021.md",
+      "key_themes": ["伯克希尔回购创纪录", "苹果持仓贡献", "通胀回归"]
+    },
+    {
+      "year": 2022,
+      "decade": "2020s",
+      "file": "2020s/2022.md",
+      "key_themes": ["大幅买入西方石油", "增持日本商社", "高利率环境应对"]
+    },
+    {
+      "year": 2023,
+      "decade": "2020s",
+      "file": "2020s/2023.md",
+      "key_themes": ["缅怀查理·芒格", "伯克希尔60年回顾", "芒格的智慧遗产", "少数关键决策的重要性", "现金储备创新高"],
+      "key_quotes": ["Charlie Munger — my partner for 60 years — died on November 28, just 33 days before his 100th birthday.", "The weeds wither away in significance as the flowers bloom. Over time, it takes just a few winners to work wonders.", "Charlie was the 'abominable no-man.' If I came up with a harebrained idea, he would immediately say 'no.'", "Our satisfactory results have been the product of about a dozen truly good decisions — that would be about one every five years.", "In 58 years of Berkshire management, most of my capital-allocation decisions have been no better than so-so."],
+      "major_investments": ["减持苹果", "继续增持日本商社", "现金储备超$160B"],
+      "market_context": "AI热潮推动科技股暴涨，通胀开始缓和，利率维持高位",
+      "significance": "巴菲特最感人的一封信。在缅怀60年挚友芒格的同时，坦诚承认自己多数决策只是'马马虎虎'，真正的财富来自少数几个正确的重大决策。这是对投资生涯最诚实的自我评价。"
+    },
+    {
+      "year": 2024,
+      "decade": "2020s",
+      "file": "2020s/2024.md",
+      "key_themes": ["大幅减持苹果", "现金储备超$300B", "格雷格·阿贝尔接班确认", "财政赤字警告", "纳税人贡献"]
     }
-  ],
-  "_template": {
-    "year": "int",
-    "decade": "string (1960s-2020s)",
-    "file": "relative path to markdown file",
-    "key_themes": "array of theme tags",
-    "key_quotes": "array of notable quotes from this letter"
-  }
+  ]
 }

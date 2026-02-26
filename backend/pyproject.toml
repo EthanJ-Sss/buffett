@@ -1,0 +1,9 @@
+[project]
+name = "buffett-simulator-backend"
+version = "0.1.0"
+description = "巴菲特&芒格投资模拟器后端"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

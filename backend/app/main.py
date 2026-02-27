@@ -1,17 +1,27 @@
+from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
+from app.db.database import init_db
 from app.api.routes.health import router as health_router
 from app.api.routes.knowledge import router as knowledge_router
 from app.api.routes.chat import router as chat_router
 from app.api.routes.financial import router as financial_router
 from app.api.routes.analysis import router as analysis_router
 
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    await init_db()
+    yield
+
+
 app = FastAPI(
     title=settings.app_name,
     version="0.1.0",
     description="基于 LLM 的巴菲特&芒格投资模拟器 API",
+    lifespan=lifespan,
 )
 
 app.add_middleware(

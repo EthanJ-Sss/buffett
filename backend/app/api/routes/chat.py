@@ -70,7 +70,7 @@ async def send_message(request: ChatRequest, service: ChatService = Depends(get_
 
 @router.get("/conversations")
 async def list_conversations(service: ChatService = Depends(get_chat_service)):
-    conversations = service.list_conversations()
+    conversations = await service.list_conversations()
     return {
         "conversations": [
             {
@@ -87,7 +87,7 @@ async def list_conversations(service: ChatService = Depends(get_chat_service)):
 
 @router.get("/conversations/{conversation_id}")
 async def get_conversation(conversation_id: str, service: ChatService = Depends(get_chat_service)):
-    conv = service.get_conversation(conversation_id)
+    conv = await service.get_conversation(conversation_id)
     if not conv:
         raise HTTPException(status_code=404, detail="Conversation not found")
     return conv.model_dump()
@@ -95,7 +95,7 @@ async def get_conversation(conversation_id: str, service: ChatService = Depends(
 
 @router.delete("/conversations/{conversation_id}")
 async def delete_conversation(conversation_id: str, service: ChatService = Depends(get_chat_service)):
-    deleted = service.delete_conversation(conversation_id)
+    deleted = await service.delete_conversation(conversation_id)
     if not deleted:
         raise HTTPException(status_code=404, detail="Conversation not found")
     return {"deleted": True}

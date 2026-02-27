@@ -1,11 +1,16 @@
 import uuid
 from datetime import datetime
 
+from sqlalchemy import select
+from sqlalchemy.orm import selectinload
+
 from app.core.analysis.scorer import CompanyScorer
 from app.core.analysis.valuation import ValuationEngine
 from app.core.analysis.risk_checker import RiskChecker
 from app.core.llm.client import LLMClient
 from app.core.llm.prompt_engine import PromptEngine
+from app.db.database import get_session
+from app.db.models import AnalysisReportDB
 from app.models.analysis import AnalysisRequest, DCFInput
 from app.services.data_service import DataService
 
@@ -23,7 +28,6 @@ class AnalysisService:
         self.scorer = CompanyScorer()
         self.valuation = ValuationEngine()
         self.risk_checker = RiskChecker()
-        self._reports: dict[str, dict] = {}
 
     async def analyze(self, request: AnalysisRequest) -> dict:
         """Full analysis pipeline."""
@@ -83,7 +87,7 @@ class AnalysisService:
 
         # Step 6: Assemble report
         report_id = str(uuid.uuid4())
-        report = {
+        report_data = {
             "id": report_id,
             "ticker": quote.ticker,
             "company_name": quote.name,
@@ -95,27 +99,47 @@ class AnalysisService:
             "created_at": datetime.utcnow().isoformat(),
         }
 
-        self._reports[report_id] = report
-        return report
+        # Save to DB
+        async for session in get_session():
+            db_report = AnalysisReportDB(
+                id=report_id,
+                ticker=quote.ticker,
+                company_name=quote.name,
+                overall_score=scores.overall_score,
+                report_data=report_data,
+            )
+            session.add(db_report)
+            await session.commit()
+            break
 
-    def get_report(self, report_id: str) -> dict | None:
-        return self._reports.get(report_id)
+        return report_data
 
-    def list_reports(self) -> list[dict]:
-        return sorted(
-            [
+    async def get_report(self, report_id: str) -> dict | None:
+        async for session in get_session():
+            stmt = select(AnalysisReportDB).where(AnalysisReportDB.id == report_id)
+            result = await session.execute(stmt)
+            report_db = result.scalar_one_or_none()
+            if report_db:
+                return report_db.report_data
+        return None
+
+    async def list_reports(self) -> list[dict]:
+        async for session in get_session():
+            stmt = select(AnalysisReportDB).order_by(AnalysisReportDB.created_at.desc())
+            result = await session.execute(stmt)
+            reports_db = result.scalars().all()
+            
+            return [
                 {
-                    "id": r["id"],
-                    "ticker": r["ticker"],
-                    "company_name": r["company_name"],
-                    "overall_score": r["scores"]["overall_score"],
-                    "created_at": r["created_at"],
+                    "id": r.id,
+                    "ticker": r.ticker,
+                    "company_name": r.company_name,
+                    "overall_score": r.overall_score,
+                    "created_at": r.created_at.isoformat(),
                 }
-                for r in self._reports.values()
-            ],
-            key=lambda x: x["created_at"],
-            reverse=True,
-        )
+                for r in reports_db
+            ]
+        return []
 
     def _format_financial_data(self, quote, metrics, scores) -> str:
         return (

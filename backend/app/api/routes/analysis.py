@@ -51,7 +51,7 @@ async def analyze_company(request: AnalysisRequest):
 @router.get("/report/{report_id}")
 async def get_report(report_id: str):
     service = get_analysis_service()
-    report = service.get_report(report_id)
+    report = await service.get_report(report_id)
     if not report:
         raise HTTPException(status_code=404, detail="Report not found")
     return report
@@ -60,4 +60,4 @@ async def get_report(report_id: str):
 @router.get("/history")
 async def get_analysis_history():
     service = get_analysis_service()
-    return {"reports": service.list_reports()}
+    return {"reports": await service.list_reports()}

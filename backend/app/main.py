@@ -6,6 +6,7 @@ from app.api.routes.health import router as health_router
 from app.api.routes.knowledge import router as knowledge_router
 from app.api.routes.chat import router as chat_router
 from app.api.routes.financial import router as financial_router
+from app.api.routes.analysis import router as analysis_router
 
 app = FastAPI(
     title=settings.app_name,
@@ -25,3 +26,4 @@ app.include_router(health_router)
 app.include_router(knowledge_router)
 app.include_router(chat_router)
 app.include_router(financial_router)
+app.include_router(analysis_router)

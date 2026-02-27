@@ -59,3 +59,32 @@ class RiskFactor(BaseModel):
     severity: str  # "critical", "high", "medium", "low"
     description: str
     triggered: bool
+
+
+class DCFInput(BaseModel):
+    free_cash_flow: float
+    growth_rate: float = 0.08  # 高速增长期增长率
+    terminal_growth_rate: float = 0.03  # 永续增长率
+    discount_rate: float = 0.10  # 折现率 (WACC)
+    high_growth_years: int = 10
+    shares_outstanding: float = 1
+
+
+class ValuationResult(BaseModel):
+    method: str
+    label: str
+    intrinsic_value_per_share: float | None
+    current_price: float
+    margin_of_safety: float | None  # percentage
+    verdict: str  # "undervalued", "fairly_valued", "overvalued", "n/a"
+    details: dict = {}
+
+
+class ValuationSummary(BaseModel):
+    ticker: str
+    company_name: str
+    current_price: float
+    valuations: list[ValuationResult]
+    average_intrinsic_value: float | None
+    average_margin_of_safety: float | None
+    overall_verdict: str

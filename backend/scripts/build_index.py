@@ -12,13 +12,13 @@ def main():
     print("Building knowledge base index...")
     
     embedding_function = None
+    # If OpenAI key is present, KnowledgeIndexer will automatically use it.
+    # If not, it will default to Chroma's default embedding (all-MiniLM-L6-v2).
+    # We don't need to force a dummy embedding here unless we specifically want to test the 1536 dimension without an API key.
+    # For consistency with the API (which defaults to None/Chroma default when no key), we should let it default.
+    
     if not settings.openai_api_key:
-        print("Warning: No OpenAI API key found. Using dummy embedding function for testing.")
-        class DummyEmbeddingFunction:
-            def __call__(self, input: list[str]) -> list[list[float]]:
-                # Return random embeddings of dimension 1536 (OpenAI ada-002 size)
-                return [[0.1] * 1536 for _ in input]
-        embedding_function = DummyEmbeddingFunction()
+        print("Warning: No OpenAI API key found. Using default Chroma embedding (all-MiniLM-L6-v2).")
 
     indexer = KnowledgeIndexer(
         knowledge_path=settings.knowledge_base_path,

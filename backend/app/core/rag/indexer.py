@@ -30,7 +30,7 @@ class KnowledgeIndexer:
                 model_name="text-embedding-3-small"
             )
         else:
-            self.embedding_function = None
+            self.embedding_function = embedding_functions.DefaultEmbeddingFunction()
 
     def build_index(self) -> dict:
         """Build vector index from all knowledge base documents."""

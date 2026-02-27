@@ -39,3 +39,24 @@ export const knowledgeAPI = {
   getMentalModelDetail: (id: string) =>
     fetchAPI<any>(`/api/knowledge/mental-models/${id}`),
 };
+
+export const analysisAPI = {
+  search: (query: string) =>
+    fetchAPI<{ results: any[] }>(`/api/analysis/search?q=${encodeURIComponent(query)}`),
+  analyze: (ticker: string, manualData?: Record<string, any>) =>
+    fetchAPI<any>("/api/analysis/analyze", {
+      method: "POST",
+      body: JSON.stringify({ ticker, manual_data: manualData }),
+    }),
+  getReport: (id: string) =>
+    fetchAPI<any>(`/api/analysis/report/${id}`),
+  getHistory: () =>
+    fetchAPI<{ reports: any[] }>("/api/analysis/history"),
+};
+
+export const financialAPI = {
+  getQuote: (ticker: string) =>
+    fetchAPI<any>(`/api/financial/quote/${ticker}`),
+  getHistory: (ticker: string, period?: string) =>
+    fetchAPI<any>(`/api/financial/history/${ticker}?period=${period || "10y"}`),
+};

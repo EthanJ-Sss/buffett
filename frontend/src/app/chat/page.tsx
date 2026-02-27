@@ -1,14 +1,38 @@
-import { AppLayout } from "@/components/layout/app-layout";
+"use client";
+
+import { useState } from "react";
+import { ChatWindow } from "@/components/chat/chat-window";
+import { ChatHistory } from "@/components/chat/chat-history";
 
 export default function ChatPage() {
+  const [selectedConversationId, setSelectedConversationId] = useState<string | null>(null);
+
+  const handleSelectConversation = (id: string) => {
+    setSelectedConversationId(id);
+  };
+
+  const handleNewChat = () => {
+    setSelectedConversationId(null);
+  };
+
   return (
-    <AppLayout title="投资建议对话">
-      <div className="max-w-4xl mx-auto">
-        <h2 className="text-2xl font-serif font-bold mb-4">AI 投资顾问</h2>
-        <p className="text-muted-foreground">
-          与模拟的巴菲特或芒格进行对话，获取投资建议。
-        </p>
+    <div className="flex h-[calc(100vh-4rem)] overflow-hidden">
+      {/* Sidebar - hidden on mobile by default */}
+      <div className="hidden md:block h-full">
+        <ChatHistory
+          selectedId={selectedConversationId}
+          onSelect={handleSelectConversation}
+          onNewChat={handleNewChat}
+        />
       </div>
-    </AppLayout>
+
+      {/* Main Chat Area */}
+      <div className="flex-1 h-full p-4 md:p-6 bg-muted/5">
+        <ChatWindow 
+          key={selectedConversationId || "new"} 
+          initialConversationId={selectedConversationId}
+        />
+      </div>
+    </div>
   );
 }

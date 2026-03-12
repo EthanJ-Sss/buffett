@@ -88,13 +88,13 @@ export default async function LearnPage() {
                     <p className="text-muted-foreground line-clamp-3 mb-4">
                       {caseStudy.summary}
                     </p>
-                    <div className="flex flex-wrap gap-2">
-                      {caseStudy.key_lessons.slice(0, 2).map((lesson, i) => (
-                        <span key={i} className="text-xs bg-secondary text-secondary-foreground px-2 py-1 rounded-full">
-                          {lesson}
-                        </span>
-                      ))}
-                    </div>
+                  <div className="flex flex-wrap gap-2">
+                    {caseStudy.key_lessons && Array.isArray(caseStudy.key_lessons) && caseStudy.key_lessons.slice(0, 2).map((lesson, i) => (
+                      <span key={i} className="text-xs bg-secondary text-secondary-foreground px-2 py-1 rounded-full">
+                        {lesson}
+                      </span>
+                    ))}
+                  </div>
                   </CardContent>
                 </Card>
               </Link>

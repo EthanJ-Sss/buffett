@@ -1,7 +1,10 @@
+import logging
 from dataclasses import dataclass
 from typing import AsyncIterator
 
 from openai import AsyncOpenAI
+
+logger = logging.getLogger(__name__)
 
 
 @dataclass
@@ -20,11 +23,13 @@ class LLMClient:
         base_url: str | None = None,
         temperature: float = 0.7,
         max_tokens: int = 2000,
+        timeout: float = 120,
     ):
         self.model = model
         self.temperature = temperature
         self.max_tokens = max_tokens
-        self.client = AsyncOpenAI(api_key=api_key, base_url=base_url)
+        logger.info("[LLMClient] model=%s, base_url=%s, timeout=%ss", model, base_url or "default", timeout)
+        self.client = AsyncOpenAI(api_key=api_key, base_url=base_url, timeout=timeout)
 
     def build_messages(
         self,
@@ -50,16 +55,21 @@ class LLMClient:
         messages = self.build_messages(
             system_prompt, user_message, conversation_history
         )
+        effective_tokens = max_tokens or self.max_tokens
+        logger.info("[LLM] chat start — model=%s, max_tokens=%d, messages=%d", self.model, effective_tokens, len(messages))
         response = await self.client.chat.completions.create(
             model=self.model,
             messages=messages,
             temperature=temperature or self.temperature,
-            max_tokens=max_tokens or self.max_tokens,
+            max_completion_tokens=effective_tokens,
             stream=False,
         )
         choice = response.choices[0]
+        content = choice.message.content or ""
+        logger.info("[LLM] chat done — content_len=%d, prompt_tokens=%d, completion_tokens=%d",
+                     len(content), response.usage.prompt_tokens, response.usage.completion_tokens)
         return LLMResponse(
-            content=choice.message.content or "",
+            content=content,
             prompt_tokens=response.usage.prompt_tokens,
             completion_tokens=response.usage.completion_tokens,
             model=response.model,
@@ -81,7 +91,7 @@ class LLMClient:
             model=self.model,
             messages=messages,
             temperature=temperature or self.temperature,
-            max_tokens=max_tokens or self.max_tokens,
+            max_completion_tokens=max_tokens or self.max_tokens,
             stream=True,
         )
         async for chunk in stream:

@@ -1,6 +1,19 @@
+import logging
+import sys
 from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
+    datefmt="%H:%M:%S",
+    stream=sys.stdout,
+    force=True,
+)
+logging.getLogger("sqlalchemy.engine").handlers.clear()
+logging.getLogger("httpx").setLevel(logging.WARNING)
 
 from app.config import settings
 from app.db.database import init_db

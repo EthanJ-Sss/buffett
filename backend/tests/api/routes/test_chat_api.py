@@ -23,14 +23,14 @@ def mock_chat_service():
         
     service.process_message_stream = AsyncMock(side_effect=mock_stream)
     
-    # Mock list_conversations
+    # Mock list_conversations (must be AsyncMock since it's an async method)
     mock_conv = MagicMock()
     mock_conv.id = "test-conv-id"
     mock_conv.title = "Test Conversation"
     mock_conv.persona = Persona.BUFFETT
     mock_conv.messages = []
     mock_conv.updated_at.isoformat.return_value = "2023-01-01T00:00:00"
-    service.list_conversations.return_value = [mock_conv]
+    service.list_conversations = AsyncMock(return_value=[mock_conv])
     
     return service
 

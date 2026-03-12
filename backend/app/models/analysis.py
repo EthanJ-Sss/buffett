@@ -40,9 +40,58 @@ class OverallScore(BaseModel):
     weaknesses: list[str] = []
 
 
+class HistoricalMetricRow(BaseModel):
+    year: str
+    revenue: float | None = None
+    netIncome: float | None = None
+    roe: float | None = None
+    debtToEquity: float | None = None
+    grossMargin: float | None = None
+    netMargin: float | None = None
+    freeCashFlow: float | None = None
+
+
+class UploadedFinancialData(BaseModel):
+    """User-supplied financial data that bypasses yfinance."""
+    company_name: str
+    ticker: str
+    price: float
+    market_cap: float
+    currency: str = "USD"
+    sector: str = ""
+    industry: str = ""
+
+    pe_ratio: float | None = None
+    pb_ratio: float | None = None
+    forward_pe: float | None = None
+    dividend_yield: float | None = None
+    shares_outstanding: float | None = None
+
+    roe: float | None = None
+    roa: float | None = None
+    net_margin: float | None = None
+    gross_margin: float | None = None
+
+    debt_to_equity: float | None = None
+    current_ratio: float | None = None
+    free_cash_flow: float | None = None
+
+    revenue_growth: float | None = None
+    earnings_growth: float | None = None
+
+    net_income: float | None = None
+    depreciation: float | None = None
+    capex: float | None = None
+    working_capital_change: float | None = None
+
+    historical_metrics: list[HistoricalMetricRow] | None = None
+    management_scores: dict | None = None
+
+
 class AnalysisRequest(BaseModel):
     ticker: str
     manual_data: dict | None = None
+    uploaded_data: UploadedFinancialData | None = None
 
 
 class MoatAnalysis(BaseModel):

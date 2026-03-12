@@ -7,12 +7,13 @@ class RiskChecker:
         risks = []
 
         # 1. Excessive Debt
-        triggered = metrics.debt_to_equity is not None and metrics.debt_to_equity > 1.0
+        de = metrics.debt_to_equity
+        triggered = de is not None and de > 1.0
         risks.append(RiskFactor(
             id="excessive_debt",
             label="高负债",
             severity="high",
-            description=f"负债/权益比 ({metrics.debt_to_equity}) 超过 1.0",
+            description=f"负债/权益比为 {de:.2f}，超过警戒线 1.0" if triggered else f"负债/权益比为 {de:.2f}，处于安全范围" if de is not None else "负债/权益数据不可用",
             triggered=triggered,
         ))
 
@@ -22,7 +23,7 @@ class RiskChecker:
             id="negative_fcf",
             label="负自由现金流",
             severity="critical",
-            description="自由现金流为负，公司可能在烧钱维持运营",
+            description="自由现金流为负，公司可能在烧钱维持运营" if triggered else "自由现金流为正",
             triggered=triggered,
         ))
 
@@ -32,27 +33,29 @@ class RiskChecker:
             id="declining_revenue",
             label="收入下滑",
             severity="medium",
-            description="收入增长率为负，业务可能在萎缩",
+            description="收入增长率为负，业务可能在萎缩" if triggered else "收入增长正常",
             triggered=triggered,
         ))
 
         # 4. Low ROE
-        triggered = metrics.roe is not None and metrics.roe < 10
+        roe = metrics.roe
+        triggered = roe is not None and roe < 10
         risks.append(RiskFactor(
             id="low_roe",
             label="低 ROE",
             severity="medium",
-            description=f"ROE ({metrics.roe}) 低于 10%，资本回报率低",
+            description=f"ROE 为 {roe:.1f}%，低于 10% 警戒线，资本回报率低" if triggered else f"ROE 为 {roe:.1f}%，处于正常水平" if roe is not None else "ROE 数据不可用",
             triggered=triggered,
         ))
 
         # 5. Low Margins
-        triggered = metrics.net_margin is not None and metrics.net_margin < 5
+        nm = metrics.net_margin
+        triggered = nm is not None and nm < 5
         risks.append(RiskFactor(
             id="low_margins",
             label="低利润率",
             severity="medium",
-            description=f"净利润率 ({metrics.net_margin}) 低于 5%，竞争激烈或成本控制不佳",
+            description=f"净利润率为 {nm:.1f}%，低于 5%，竞争激烈或成本控制不佳" if triggered else f"净利润率为 {nm:.1f}%，处于正常水平" if nm is not None else "净利润率数据不可用",
             triggered=triggered,
         ))
 

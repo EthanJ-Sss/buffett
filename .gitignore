@@ -32,3 +32,14 @@ Thumbs.db
 
 # Docker
 backend-data/
+
+# Logs
+*.log
+backend/backend_error.log
+backend/debug_analysis_service.log
+
+# Debug/reproduce scripts
+backend/reproduce_issue.py
+
+# Cursor
+.cursor/

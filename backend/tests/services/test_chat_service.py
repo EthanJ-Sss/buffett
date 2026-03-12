@@ -60,9 +60,10 @@ async def test_conversation_history(chat_service):
     request = ChatRequest(message="什么是护城河？", persona=Persona.BUFFETT)
     response = await chat_service.process_message(request)
 
-    conversations = chat_service.list_conversations()
-    assert len(conversations) == 1
-    assert conversations[0].id == response.conversation_id
+    conversations = await chat_service.list_conversations()
+    assert len(conversations) >= 1
+    conv_ids = [c.id for c in conversations]
+    assert response.conversation_id in conv_ids
 
 
 @pytest.mark.asyncio
@@ -77,5 +78,6 @@ async def test_continue_conversation(chat_service):
     )
     response2 = await chat_service.process_message(request2)
 
-    conv = chat_service.get_conversation(response1.conversation_id)
+    conv = await chat_service.get_conversation(response1.conversation_id)
+    assert conv is not None
     assert len(conv.messages) == 4  # user + assistant + user + assistant

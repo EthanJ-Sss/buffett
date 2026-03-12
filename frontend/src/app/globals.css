@@ -8,6 +8,14 @@
   }
 }
 
+.pdf-page-break {
+  page-break-before: always;
+  break-before: page;
+  height: 0;
+  margin: 0;
+  padding: 0;
+}
+
 
 
 @layer base {

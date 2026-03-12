@@ -48,12 +48,17 @@ class CompanyScorer:
             explanation=f"净利润率: {metrics.net_margin:.1f}%" if metrics.net_margin else "数据不可用",
         ))
 
-        # Revenue growth
-        growth_score = min(100, (metrics.revenue_growth * 100 / 10) * 100) if metrics.revenue_growth else 50
+        # Revenue growth: revenue_growth is a decimal (0.10 = 10%), target is 10%
+        if metrics.revenue_growth is not None:
+            growth_pct = metrics.revenue_growth * 100
+            growth_score = min(100, max(0, (growth_pct / 10) * 100))
+        else:
+            growth_pct = None
+            growth_score = 50
         criteria.append(CriterionResult(
             name="revenue_growth", label="收入增长",
-            score=min(100, max(0, growth_score)), value=metrics.revenue_growth,
-            explanation=f"收入增长: {metrics.revenue_growth*100:.1f}%" if metrics.revenue_growth else "数据不可用",
+            score=growth_score, value=metrics.revenue_growth,
+            explanation=f"收入增长: {growth_pct:.1f}%" if growth_pct is not None else "数据不可用",
         ))
 
         avg_score = sum(c.score for c in criteria) / len(criteria) if criteria else 0

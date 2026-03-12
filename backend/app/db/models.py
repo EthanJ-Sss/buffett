@@ -26,7 +26,7 @@ class MessageDB(Base):
     role = Column(String, nullable=False)  # "user" or "assistant"
     content = Column(Text, nullable=False)
     persona = Column(String, nullable=True)
-    references = Column(JSON, default=[])
+    references = Column(JSON, default=list)
     timestamp = Column(DateTime, default=datetime.utcnow)
 
     conversation = relationship("ConversationDB", back_populates="messages")

@@ -1,51 +1,59 @@
 import pytest
-from unittest.mock import AsyncMock, MagicMock
+from unittest.mock import AsyncMock, MagicMock, patch
 
 from app.services.analysis_service import AnalysisService
+from app.services.data_service import CompanyQuote, FinancialMetrics
 from app.models.analysis import AnalysisRequest
 
 
 @pytest.fixture
 def mock_data_service():
     service = MagicMock()
-    quote_mock = MagicMock()
-    quote_mock.ticker = "AAPL"
-    quote_mock.name = "Apple Inc."
-    quote_mock.price = 190.0
-    quote_mock.market_cap = 3e12
-    quote_mock.pe_ratio = 28.0
-    quote_mock.pb_ratio = 45.0
-    quote_mock.dividend_yield = 0.005
-    quote_mock.sector = "Technology"
-    quote_mock.industry = "Consumer Electronics"
-    quote_mock.currency = "USD"
-    quote_mock.exchange = "NMS"
-    service.get_quote.return_value = quote_mock
-
-    metrics_mock = MagicMock()
-    metrics_mock.ticker = "AAPL"
-    metrics_mock.roe = 150.0
-    metrics_mock.roa = 28.0
-    metrics_mock.net_margin = 25.0
-    metrics_mock.gross_margin = 44.0
-    metrics_mock.debt_to_equity = 1.8
-    metrics_mock.current_ratio = 1.0
-    metrics_mock.free_cash_flow = 110e9
-    metrics_mock.revenue_growth = 0.08
-    metrics_mock.earnings_growth = 0.10
-    metrics_mock.capex_to_revenue = 3.0
-    service.get_key_metrics.return_value = metrics_mock
-    
+    service.get_quote.return_value = CompanyQuote(
+        ticker="AAPL",
+        name="Apple Inc.",
+        price=190.0,
+        market_cap=3e12,
+        pe_ratio=28.0,
+        pb_ratio=45.0,
+        dividend_yield=0.005,
+        sector="Technology",
+        industry="Consumer Electronics",
+        currency="USD",
+        exchange="NMS",
+    )
+    service.get_key_metrics.return_value = FinancialMetrics(
+        ticker="AAPL",
+        roe=150.0,
+        roa=28.0,
+        net_margin=25.0,
+        gross_margin=44.0,
+        debt_to_equity=1.8,
+        current_ratio=1.0,
+        free_cash_flow=110e9,
+        revenue_growth=0.08,
+        earnings_growth=0.10,
+        capex_to_revenue=3.0,
+    )
     return service
 
 
 @pytest.fixture
 def mock_llm_client():
     client = MagicMock()
+    client.model = "gpt-4-test"
     client.chat = AsyncMock(
         return_value=MagicMock(content="AI 分析报告内容...")
     )
     return client
+
+
+@pytest.fixture
+def mock_db_session():
+    session = AsyncMock()
+    session.add = MagicMock()
+    session.commit = AsyncMock()
+    return session
 
 
 @pytest.fixture
@@ -58,9 +66,17 @@ def analysis_service(mock_data_service, mock_llm_client):
 
 
 @pytest.mark.asyncio
-async def test_analyze_company(analysis_service):
-    request = AnalysisRequest(ticker="AAPL")
-    report = await analysis_service.analyze(request)
-    assert report["ticker"] == "AAPL"
-    assert "scores" in report
-    assert "ai_analysis" in report
+async def test_analyze_company(analysis_service, mock_db_session):
+    async def mock_get_session():
+        yield mock_db_session
+
+    with patch("app.services.analysis_service.get_session", mock_get_session):
+        request = AnalysisRequest(ticker="AAPL")
+        report = await analysis_service.analyze(request)
+        assert report["ticker"] == "AAPL"
+        assert report["company_name"] == "Apple Inc."
+        assert "scores" in report
+        assert "ai_analysis" in report
+        assert "valuation" in report
+        assert "risks" in report
+        assert report["scores"]["overall_score"] > 0

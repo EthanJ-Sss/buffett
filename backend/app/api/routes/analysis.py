@@ -15,11 +15,19 @@ def get_analysis_service():
         from app.config import settings
 
         if not hasattr(get_analysis_service, "_instance"):
+            from app.core.llm.client import LLMProviderConfig
             data_service = DataService()
+            fallback = LLMProviderConfig(
+                api_key=settings.fallback_api_key,
+                model=settings.fallback_model,
+                base_url=settings.fallback_base_url,
+                label="qwen-fallback",
+            ) if settings.has_fallback else None
             llm_client = LLMClient(
                 api_key=settings.openai_api_key,
                 model=settings.openai_model,
                 base_url=settings.openai_base_url if settings.openai_base_url != "https://api.openai.com/v1" else None,
+                fallback=fallback,
             )
             prompt_loader = PromptLoader(f"{settings.knowledge_base_path}/prompts")
             prompt_engine = PromptEngine(prompt_loader=prompt_loader)

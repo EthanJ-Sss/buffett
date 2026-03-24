@@ -26,10 +26,18 @@ def get_chat_service():
         )
         retriever = RAGRetriever(indexer=indexer)
         rag_pipeline = RAGPipeline(retriever=retriever)
+        from app.core.llm.client import LLMProviderConfig
+        fallback = LLMProviderConfig(
+            api_key=settings.fallback_api_key,
+            model=settings.fallback_model,
+            base_url=settings.fallback_base_url,
+            label="qwen-fallback",
+        ) if settings.has_fallback else None
         llm_client = LLMClient(
             api_key=settings.openai_api_key,
             model=settings.openai_model,
             base_url=settings.openai_base_url if settings.openai_base_url != "https://api.openai.com/v1" else None,
+            fallback=fallback,
         )
         prompt_loader = PromptLoader(
             f"{settings.knowledge_base_path}/prompts"

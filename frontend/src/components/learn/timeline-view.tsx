@@ -34,7 +34,7 @@ export function TimelineView({ entries }: TimelineViewProps) {
               <div className="bg-card rounded-lg border p-4 shadow-sm hover:shadow-md transition-shadow">
                 <h3 className="font-semibold mb-2 text-lg">关键主题</h3>
                 <div className="flex flex-wrap gap-2 mb-4">
-                  {entry.key_themes.map((theme, i) => (
+                  {(entry.key_themes ?? []).map((theme, i) => (
                     <span
                       key={i}
                       className="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80"
@@ -44,7 +44,7 @@ export function TimelineView({ entries }: TimelineViewProps) {
                   ))}
                 </div>
                 
-                {entry.key_quotes.length > 0 && (
+                {(entry.key_quotes ?? []).length > 0 && (
                   <div className="space-y-2">
                     <h4 className="text-sm font-medium text-muted-foreground">金句摘录</h4>
                     {entry.key_quotes.map((quote, i) => (
